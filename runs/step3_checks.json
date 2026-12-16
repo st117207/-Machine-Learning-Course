@@ -1,0 +1,3378 @@
+{
+  "generated_at": "2026-12-11T01:42:57",
+  "n": 2048,
+  "solver": {
+    "tolerance": 1e-10,
+    "max_iter": 30,
+    "budget_seconds": 300.0
+  },
+  "baseline": {
+    "converged_first": 1948,
+    "converged_first_percent": 95.1171875,
+    "converged_final": 1977,
+    "converged_final_percent": 96.533203125,
+    "failed": 71,
+    "classifier_errors": 1
+  },
+  "by_domain": {
+    "liquid": {
+      "n": 512,
+      "converged": 444,
+      "failed": 68,
+      "dP0_converged": {
+        "n": 444,
+        "median": 5.963284284816286,
+        "mean": 9.857451323968457,
+        "p90": 23.660331230330588
+      },
+      "dP0_failed": {
+        "n": 68,
+        "median": 5.394752913472393,
+        "mean": 6.1254334841977265,
+        "p90": 12.975602703898183
+      },
+      "dT0_converged": {
+        "n": 444,
+        "median": 0.2396065416706703,
+        "mean": 0.34558073892349495,
+        "p90": 0.8317622422638851
+      },
+      "dT0_failed": {
+        "n": 68,
+        "median": 0.2508488588819334,
+        "mean": 0.3461046988362664,
+        "p90": 0.7345856933731097
+      }
+    },
+    "vapour": {
+      "n": 512,
+      "converged": 510,
+      "failed": 2,
+      "dP0_converged": {
+        "n": 510,
+        "median": 1.9586128475281537,
+        "mean": 2.2417821169366765,
+        "p90": 4.2907005683134765
+      },
+      "dP0_failed": {
+        "n": 2,
+        "median": 1.7440691821228278,
+        "mean": 1.7440691821228278,
+        "p90": 2.5502723033992463
+      },
+      "dT0_converged": {
+        "n": 510,
+        "median": 0.13538967148481387,
+        "mean": 0.19024597132692464,
+        "p90": 0.41682500392304256
+      },
+      "dT0_failed": {
+        "n": 2,
+        "median": 0.9786696782999744,
+        "mean": 0.9786696782999744,
+        "p90": 1.1575419186852167
+      }
+    },
+    "two_phase": {
+      "n": 1024,
+      "converged": 1023,
+      "failed": 1,
+      "dP0_converged": {
+        "n": 1023,
+        "median": 3.7207729816422006,
+        "mean": 4.188527753100485,
+        "p90": 6.978457675611335
+      },
+      "dP0_failed": {
+        "n": 1,
+        "median": 5.30164369920725,
+        "mean": 5.30164369920725,
+        "p90": 5.30164369920725
+      },
+      "dT0_converged": {
+        "n": 1023,
+        "median": 0.23344797850522017,
+        "mean": 0.2690415351858665,
+        "p90": 0.5435863774393768
+      },
+      "dT0_failed": {
+        "n": 1,
+        "median": 0.02144860005645681,
+        "mean": 0.02144860005645681,
+        "p90": 0.02144860005645681
+      }
+    }
+  },
+  "guess_errors": {
+    "dP0": {
+      "converged": {
+        "n": 1977,
+        "median": 3.376291889239127,
+        "mean": 4.9594745366219,
+        "p90": 10.574354141350128
+      },
+      "failed": {
+        "n": 71,
+        "median": 5.346487613812757,
+        "mean": 5.990412098435187,
+        "p90": 12.892370476837037
+      },
+      "first_attempt_failed": {
+        "n": 100,
+        "median": 4.8565363011583305,
+        "mean": 5.873445935870944,
+        "p90": 13.452832909075724
+      }
+    },
+    "dT0": {
+      "converged": {
+        "n": 1977,
+        "median": 0.2072964526705758,
+        "mean": 0.2659042913272153,
+        "p90": 0.5709811852349553
+      },
+      "failed": {
+        "n": 71,
+        "median": 0.25766664859558525,
+        "mean": 0.3593508095425707,
+        "p90": 0.8131513736025913
+      },
+      "first_attempt_failed": {
+        "n": 100,
+        "median": 0.27424314645529824,
+        "mean": 0.3610315464352307,
+        "p90": 0.7053308265600287
+      }
+    },
+    "abs_dP0_bar": {
+      "liquid_failed": {
+        "n": 68,
+        "median": 8.354233772897878,
+        "mean": 9.29459029496647,
+        "p90": 17.451978169041578
+      },
+      "liquid_converged": {
+        "n": 444,
+        "median": 8.690466078434923,
+        "mean": 18.873106411918606,
+        "p90": 49.45083388119755
+      },
+      "all_failed": {
+        "n": 71,
+        "median": 7.931414945463501,
+        "mean": 8.938359127326995,
+        "p90": 17.32137543087585
+      },
+      "all_converged": {
+        "n": 1977,
+        "median": 0.34790088912048844,
+        "mean": 4.771357514235632,
+        "p90": 10.361794964449643
+      }
+    },
+    "signed": {
+      "liquid_converged": {
+        "sP0": {
+          "n": 444,
+          "median": -1.420987258510685,
+          "mean": -3.897347733634876,
+          "p90": 11.14370839469735
+        },
+        "sT0": {
+          "n": 444,
+          "median": -0.1790227341191042,
+          "mean": -0.20794228497374012,
+          "p90": 0.21321463295860235
+        }
+      },
+      "liquid_failed": {
+        "sP0": {
+          "n": 68,
+          "median": 4.256138159360231,
+          "mean": 3.6094073767538357,
+          "p90": 12.975602703898183
+        },
+        "sT0": {
+          "n": 68,
+          "median": 0.05741863719003565,
+          "mean": 0.17016825354808549,
+          "p90": 0.7345856933731097
+        }
+      },
+      "all_converged": {
+        "sP0": {
+          "n": 1977,
+          "median": -2.6142507454967854,
+          "mean": -2.9085783524556397,
+          "p90": 2.9251561593955313
+        },
+        "sT0": {
+          "n": 1977,
+          "median": -0.13486759362163211,
+          "mean": -0.1335892606898733,
+          "p90": 0.24163991872659357
+        }
+      },
+      "all_failed": {
+        "sP0": {
+          "n": 71,
+          "median": 4.235000438070486,
+          "mean": 3.5806969532776582,
+          "p90": 12.892370476837037
+        },
+        "sT0": {
+          "n": 71,
+          "median": 0.07804675073086301,
+          "mean": 0.19024411264525784,
+          "p90": 0.8131513736025913
+        }
+      }
+    },
+    "conditioning_guess": {
+      "liquid_converged": {
+        "n": 444,
+        "median": 9.213607473721288,
+        "mean": 9.221425488371933,
+        "p90": 9.405492608775969
+      },
+      "liquid_failed": {
+        "n": 68,
+        "median": 9.10131962891726,
+        "mean": 9.100695505009872,
+        "p90": 9.235034676399051
+      }
+    }
+  },
+  "energy": {
+    "all": {
+      "min": 303.2104380777953,
+      "p05": 31211.53998108753,
+      "median": 221012.9174716029
+    },
+    "failed": {
+      "n": 71,
+      "min": 303.2104380777953,
+      "median": 368994.8939778838,
+      "n_below_1e4": 2
+    },
+    "n_abs_e_below_1e4": 33,
+    "n_abs_e_below_1e3": 2,
+    "n_abs_e_below_1e5": 388,
+    "scale_floor_share_below_1e5_percent": 18.9453125,
+    "scale_equals_target_share_percent": 99.90234375
+  },
+  "post_newton": {
+    "rel_P_percent": {
+      "n": 1977,
+      "median": 1.2749742615752866e-10,
+      "p95": 9.037759804272675e-09,
+      "max": 3.4409389738655645e-06
+    },
+    "rel_T_percent": {
+      "n": 1977,
+      "median": 2.2245577855884093e-11,
+      "p95": 1.0299568674366442e-09,
+      "max": 6.752942729644529e-07
+    }
+  },
+  "self_consistency": {
+    "n": 198,
+    "converged": 198,
+    "converged_percent": 100.0,
+    "domain_ok": 172,
+    "median_rel_P_percent": 5.565938283998759e-10,
+    "median_rel_T_percent": 7.2178959482414325e-12,
+    "max_rel_P_percent": 2.5331903895351503e-06,
+    "max_rel_T_percent": 6.755599452725665e-07,
+    "mean_iterations": 3.121212121212121,
+    "one_phase": {
+      "n": 106,
+      "converged": 106
+    },
+    "first_failed": {
+      "n": 42,
+      "converged": 42
+    },
+    "by_stratum": {
+      "first_attempt_failed": {
+        "n": 40,
+        "converged": 40,
+        "converged_percent": 100.0,
+        "domain_ok": 14,
+        "same_state": 14,
+        "median_rel_P_percent": 2.061263703841325e-09,
+        "median_rel_T_percent": 6.391619505269341e-12
+      },
+      "liquid": {
+        "n": 40,
+        "converged": 40,
+        "converged_percent": 100.0,
+        "domain_ok": 40,
+        "same_state": 40,
+        "median_rel_P_percent": 9.653678468473914e-10,
+        "median_rel_T_percent": 1.8953695580828482e-12
+      },
+      "vapour": {
+        "n": 40,
+        "converged": 40,
+        "converged_percent": 100.0,
+        "domain_ok": 40,
+        "same_state": 40,
+        "median_rel_P_percent": 8.747925039570352e-11,
+        "median_rel_T_percent": 6.980988453346831e-12
+      },
+      "two_phase": {
+        "n": 40,
+        "converged": 40,
+        "converged_percent": 100.0,
+        "domain_ok": 40,
+        "same_state": 40,
+        "median_rel_P_percent": 3.6094327287618173e-10,
+        "median_rel_T_percent": 3.664689942461612e-11
+      },
+      "two_phase_boundary": {
+        "n": 40,
+        "converged": 40,
+        "converged_percent": 100.0,
+        "domain_ok": 40,
+        "same_state": 40,
+        "median_rel_P_percent": 3.937476859816892e-10,
+        "median_rel_T_percent": 4.018838229998718e-11
+      }
+    },
+    "rows": [
+      {
+        "index": 4,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 383158.9135341159,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.809268235669046e-13,
+        "rel_P_percent": 4.103388948721021e-09,
+        "rel_T_percent": 1.683271921152373e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 21,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 229167.27847917686,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.391656396296959e-12,
+        "rel_P_percent": 3.0466540913152414e-09,
+        "rel_T_percent": 9.039564571532533e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 22,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 122798.63551058149,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0975304907581747e-12,
+        "rel_P_percent": 1.1685492244393401e-09,
+        "rel_T_percent": 5.829230942256758e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 39,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 15407.090789316628,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.1502601925181562e-11,
+        "rel_P_percent": 7.049604955691952e-13,
+        "rel_T_percent": 1.5486748716021768e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 46,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 140713.2925344519,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.491346455868448e-12,
+        "rel_P_percent": 6.559998077782801e-09,
+        "rel_T_percent": 3.1339360804206353e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 60,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 271167.7077881089,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.3577874565311276e-12,
+        "rel_P_percent": 1.4928782122050625e-09,
+        "rel_T_percent": 5.6772113049129505e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 72,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 281781.0316606528,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.43655746579874e-13,
+        "rel_P_percent": 7.711701110143912e-11,
+        "rel_T_percent": 7.68604934969933e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 85,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 252199.55015308564,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.592370419704406e-12,
+        "rel_P_percent": 1.1541321738760016e-09,
+        "rel_T_percent": 6.94573093857387e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 86,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 77965.07489863201,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.460738307525106e-13,
+        "rel_P_percent": 6.946182508431283e-11,
+        "rel_T_percent": 4.640350315888612e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 100,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 198030.9795233072,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.041939141695464e-12,
+        "rel_P_percent": 6.458411877413964e-10,
+        "rel_T_percent": 1.3537771259620206e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 101,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 257263.7982994662,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.6648948161790634e-12,
+        "rel_P_percent": 2.181385832963725e-09,
+        "rel_T_percent": 4.022161900262354e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 105,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 398546.55231823015,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.761405032974921e-13,
+        "rel_P_percent": 2.371543803745885e-09,
+        "rel_T_percent": 8.882242656664812e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 107,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 328833.2121477271,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0452298771522625e-12,
+        "rel_P_percent": 9.463273827827507e-11,
+        "rel_T_percent": 6.498316395639738e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 126,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 148838.709613435,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.914766297274576e-13,
+        "rel_P_percent": 8.797030181690019e-11,
+        "rel_T_percent": 7.568252546901602e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 130,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 178298.69353393352,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.737604553540355e-13,
+        "rel_P_percent": 8.706937493581652e-11,
+        "rel_T_percent": 6.672595573660521e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 133,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 88124.74813950818,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.591988204074826e-11,
+        "rel_P_percent": 3.592839038763804e-10,
+        "rel_T_percent": 1.2246594836819663e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 165,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 208895.04181817384,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.947420259976229e-13,
+        "rel_P_percent": 8.841414667846973e-11,
+        "rel_T_percent": 7.138219280912203e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 184,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 67300.65736653982,
+        "converged": true,
+        "iterations": 4,
+        "residual": 2.378447310555077e-15,
+        "rel_P_percent": 4.586952515875767e-10,
+        "rel_T_percent": 2.1924771671519576e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 195,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 303399.01189181826,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.058691939283828e-13,
+        "rel_P_percent": 1.6211325835890145e-09,
+        "rel_T_percent": 1.7448672345938884e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 210,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 379281.1362491052,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.345826122690302e-11,
+        "rel_P_percent": 8.439038538562089e-09,
+        "rel_T_percent": 3.585077923269972e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 215,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 58153.85177188659,
+        "converged": true,
+        "iterations": 4,
+        "residual": 6.631130042157332e-14,
+        "rel_P_percent": 8.955989468386489e-11,
+        "rel_T_percent": 1.6866952742829552e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 224,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 355266.1469858144,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.1663874592323982e-12,
+        "rel_P_percent": 1.6444178551673658e-09,
+        "rel_T_percent": 6.5659235345344605e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 230,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 247707.36966331096,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.580951356395269e-12,
+        "rel_P_percent": 1.4993619856048582e-09,
+        "rel_T_percent": 2.5216541861379563e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 232,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 271740.11307824176,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.028478793066411e-12,
+        "rel_P_percent": 8.980756995660978e-11,
+        "rel_T_percent": 6.954085857882811e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 248,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 368994.8939778838,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.0579726088190194e-12,
+        "rel_P_percent": 3.050514497945681e-09,
+        "rel_T_percent": 7.169047336569791e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 263,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 174525.9142961651,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0489163990982024e-12,
+        "rel_P_percent": 4.713629933354828e-10,
+        "rel_T_percent": 2.121696979342973e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 268,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 66926.42162316992,
+        "converged": true,
+        "iterations": 4,
+        "residual": 1.9133975925181545e-14,
+        "rel_P_percent": 3.5338299741814415e-11,
+        "rel_T_percent": 1.9092593135242957e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 270,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 31513.388729568556,
+        "converged": true,
+        "iterations": 4,
+        "residual": 5.368068029162431e-14,
+        "rel_P_percent": 2.5726064927119542e-12,
+        "rel_T_percent": 4.576380181102981e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 293,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 396554.31673561205,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.0703575431397e-13,
+        "rel_P_percent": 9.052787584800979e-10,
+        "rel_T_percent": 7.191747399634331e-13,
+        "domain_ok": true
+      },
+      {
+        "index": 294,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 393930.62727465766,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.102643295711553e-13,
+        "rel_P_percent": 2.2581385912708033e-09,
+        "rel_T_percent": 7.524551458240539e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 298,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 158107.3626508309,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.6707511144998278e-12,
+        "rel_P_percent": 1.7241829228010667e-09,
+        "rel_T_percent": 8.736598398850741e-13,
+        "domain_ok": true
+      },
+      {
+        "index": 300,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 260222.54561385253,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0528607955886101e-12,
+        "rel_P_percent": 9.458187377929276e-11,
+        "rel_T_percent": 6.504837325730781e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 309,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 7799.279011579144,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.280863264924735e-11,
+        "rel_P_percent": 2.9020217547864525e-09,
+        "rel_T_percent": 3.10608269512605e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 322,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 407925.0357307466,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.129436717817933e-13,
+        "rel_P_percent": 2.3932962451065885e-09,
+        "rel_T_percent": 6.360575637585275e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 325,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 239887.732809216,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.12153585764997e-12,
+        "rel_P_percent": 5.957768859894944e-09,
+        "rel_T_percent": 7.785523921265723e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 347,
+        "domain": 2,
+        "strata": [
+          "two_phase",
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 216641.86911147152,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.091144300289579e-12,
+        "rel_P_percent": 5.213889872030497e-09,
+        "rel_T_percent": 1.5380751083740437e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 382,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 222290.98911153775,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.475129194129597e-13,
+        "rel_P_percent": 5.89853329912084e-11,
+        "rel_T_percent": 7.564084735801476e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 396,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 183210.3996751631,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.828947366619287e-13,
+        "rel_P_percent": 8.758605851983304e-11,
+        "rel_T_percent": 7.238913438832909e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 415,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 236627.9767151637,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.465738131422426e-13,
+        "rel_P_percent": 4.2090660357036945e-10,
+        "rel_T_percent": 1.6972123368911451e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 424,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 398750.27564995334,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.2993660702188023e-12,
+        "rel_P_percent": 2.7288950625549416e-09,
+        "rel_T_percent": 1.1921084280555672e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 440,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 274622.16832162073,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.1555741857769617e-12,
+        "rel_P_percent": 8.224601118306437e-10,
+        "rel_T_percent": 1.7998866778748048e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 450,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 246496.95776897614,
+        "converged": true,
+        "iterations": 3,
+        "residual": 6.864574386919525e-13,
+        "rel_P_percent": 6.705192370086707e-10,
+        "rel_T_percent": 1.7633994284558344e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 484,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 189505.2851305714,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.0954120009988872e-12,
+        "rel_P_percent": 6.7415820237469426e-09,
+        "rel_T_percent": 5.929346904698222e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 494,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 23690.841322795877,
+        "converged": true,
+        "iterations": 4,
+        "residual": 4.3150516727707657e-14,
+        "rel_P_percent": 4.72072068153697e-12,
+        "rel_T_percent": 2.0714145400870065e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 501,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 396497.1053780923,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0660409758926809e-12,
+        "rel_P_percent": 2.208098216752788e-09,
+        "rel_T_percent": 9.4359878567133e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 507,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 222669.284055037,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.60517936418371e-12,
+        "rel_P_percent": 2.1799028092987913e-09,
+        "rel_T_percent": 2.9723371043049797e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 516,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 181637.73664117372,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.537400296470707e-12,
+        "rel_P_percent": 1.7301386502335989e-09,
+        "rel_T_percent": 5.946285426794463e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 528,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 167895.12302798242,
+        "converged": true,
+        "iterations": 4,
+        "residual": 1.0574063295244544e-14,
+        "rel_P_percent": 1.8346268482093686e-11,
+        "rel_T_percent": 1.083243777512947e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 534,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 70695.21090023425,
+        "converged": true,
+        "iterations": 4,
+        "residual": 8.439447549071022e-15,
+        "rel_P_percent": 4.8822044031834275e-11,
+        "rel_T_percent": 1.2193049081227264e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 551,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 73825.67135445944,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.716440985841099e-12,
+        "rel_P_percent": 5.498395677929523e-10,
+        "rel_T_percent": 5.178061812230748e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 560,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 191383.16026401962,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0293686659257634e-12,
+        "rel_P_percent": 1.0023139301696226e-09,
+        "rel_T_percent": 2.231281433860195e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 574,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 257607.81244029966,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.424186176539986e-11,
+        "rel_P_percent": 1.326638829463535e-09,
+        "rel_T_percent": 1.0732520803769187e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 576,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 110281.75310205636,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.1899445541817862e-12,
+        "rel_P_percent": 2.7147904007953124e-10,
+        "rel_T_percent": 2.3362446444690047e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 578,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 329230.53530344606,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.826477552626279e-12,
+        "rel_P_percent": 1.3812340788886547e-09,
+        "rel_T_percent": 5.628813078242821e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 588,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 78205.24991896594,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.102677439659029e-13,
+        "rel_P_percent": 6.632641617963628e-11,
+        "rel_T_percent": 3.5170412106571846e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 603,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 306167.8091122024,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0047599242615798e-12,
+        "rel_P_percent": 8.450831413861503e-11,
+        "rel_T_percent": 7.196878457649956e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 607,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 370133.1093119565,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.2975894470143463e-13,
+        "rel_P_percent": 7.0822571610442495e-12,
+        "rel_T_percent": 7.080493997233997e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 610,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 363364.24032290303,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.201253427877416e-12,
+        "rel_P_percent": 2.8466874116683042e-09,
+        "rel_T_percent": 7.759923407152713e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 620,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 242269.031499095,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.6811139686825818e-11,
+        "rel_P_percent": 4.392312869537308e-10,
+        "rel_T_percent": 3.520852085767424e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 632,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 313980.3763213251,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.2843160905804688e-12,
+        "rel_P_percent": 1.9611818156926303e-10,
+        "rel_T_percent": 1.4610743155385485e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 633,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 193506.75831541396,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.06799814327104e-12,
+        "rel_P_percent": 3.48892564321089e-10,
+        "rel_T_percent": 1.3286546489007125e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 640,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 408689.1084045394,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.307790632208851e-12,
+        "rel_P_percent": 1.8993834129235681e-10,
+        "rel_T_percent": 1.4493474224040826e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 642,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 344759.6206876684,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.388940821280863e-13,
+        "rel_P_percent": 1.5903784774912025e-09,
+        "rel_T_percent": 1.1063393504011658e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 667,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 346152.38552131085,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.258818012711826e-12,
+        "rel_P_percent": 7.923663839484799e-10,
+        "rel_T_percent": 6.199260989301039e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 675,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 183116.96973226874,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.4406658543260984e-12,
+        "rel_P_percent": 3.7203824232650426e-10,
+        "rel_T_percent": 4.0800794244145586e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 679,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 237384.95386862895,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.91994470384452e-13,
+        "rel_P_percent": 8.577752284212029e-11,
+        "rel_T_percent": 2.565420139091788e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 725,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 100090.5169242151,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.198283084272532e-12,
+        "rel_P_percent": 9.16389502078075e-08,
+        "rel_T_percent": 1.7555642471439983e-08,
+        "domain_ok": true
+      },
+      {
+        "index": 731,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 192234.0220333632,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.6749468397528161e-12,
+        "rel_P_percent": 1.3444237918964528e-10,
+        "rel_T_percent": 3.9283880576261845e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 736,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 45149.493618033135,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.843779776384955e-12,
+        "rel_P_percent": 2.674804350862803e-11,
+        "rel_T_percent": 1.1710817900509342e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 743,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 429712.076851204,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.1508477732822e-14,
+        "rel_P_percent": 7.989084421375743e-09,
+        "rel_T_percent": 1.5083570179727256e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 756,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 163717.64498579846,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0107913535608372e-12,
+        "rel_P_percent": 5.635147780326684e-10,
+        "rel_T_percent": 2.256158668872748e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 763,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 401082.68773797987,
+        "converged": true,
+        "iterations": 3,
+        "residual": 6.94038366427738e-13,
+        "rel_P_percent": 2.0409712598064646e-09,
+        "rel_T_percent": 6.933858271752656e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 765,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 383230.1731390251,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.1515373315300412e-12,
+        "rel_P_percent": 2.0467342810223248e-10,
+        "rel_T_percent": 1.0041661729239094e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 772,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 79571.74141820893,
+        "converged": true,
+        "iterations": 4,
+        "residual": 2.1995244543172896e-16,
+        "rel_P_percent": 1.491171456347426e-11,
+        "rel_T_percent": 3.369868963365079e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 773,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 196681.72881498392,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.844114762499068e-13,
+        "rel_P_percent": 3.869076389728016e-10,
+        "rel_T_percent": 2.6816727314053795e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 776,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 142794.53296496518,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.171253334549255e-12,
+        "rel_P_percent": 8.717564702998142e-10,
+        "rel_T_percent": 2.92483050797112e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 778,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 161749.29442513268,
+        "converged": true,
+        "iterations": 4,
+        "residual": 2.519044227317269e-15,
+        "rel_P_percent": 1.5658960377518884e-11,
+        "rel_T_percent": 3.74663411693932e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 788,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 70920.03192649098,
+        "converged": true,
+        "iterations": 3,
+        "residual": 6.6109411404201765e-12,
+        "rel_P_percent": 2.2162482118436076e-10,
+        "rel_T_percent": 3.9988814278372335e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 804,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 93568.50752606247,
+        "converged": true,
+        "iterations": 4,
+        "residual": 6.687424768910456e-15,
+        "rel_P_percent": 1.2312409285090445e-11,
+        "rel_T_percent": 6.641535005696381e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 815,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 314086.33163572126,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.5293422260448142e-12,
+        "rel_P_percent": 2.2578554173758463e-10,
+        "rel_T_percent": 8.80908704111881e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 819,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 425393.0598485597,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.639982864358128e-13,
+        "rel_P_percent": 1.7119044664575832e-09,
+        "rel_T_percent": 1.1014025669756905e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 823,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 34284.875761808886,
+        "converged": true,
+        "iterations": 4,
+        "residual": 2.5466474481864803e-15,
+        "rel_P_percent": 2.927763572072154e-11,
+        "rel_T_percent": 4.192916364027765e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 824,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 411056.3711991758,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.67799114802328e-13,
+        "rel_P_percent": 9.257234189159763e-10,
+        "rel_T_percent": 5.228391378827951e-13,
+        "domain_ok": true
+      },
+      {
+        "index": 825,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 338842.567813492,
+        "converged": true,
+        "iterations": 3,
+        "residual": 6.662575287109076e-13,
+        "rel_P_percent": 1.9512957906300805e-10,
+        "rel_T_percent": 2.0721525733023173e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 870,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 88003.64555562992,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.3858471516597346e-12,
+        "rel_P_percent": 2.655276096074161e-09,
+        "rel_T_percent": 3.7856741755754586e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 893,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 347626.9406237064,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.321422597831154e-12,
+        "rel_P_percent": 3.6232720283599526e-10,
+        "rel_T_percent": 1.2668068952223124e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 907,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 417546.1286867348,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.2359029257216666e-13,
+        "rel_P_percent": 2.077102630774298e-09,
+        "rel_T_percent": 7.716377120756406e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 914,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 195686.52808983697,
+        "converged": true,
+        "iterations": 4,
+        "residual": 1.3385411692232225e-15,
+        "rel_P_percent": 6.347565548643465e-10,
+        "rel_T_percent": 3.573378597990864e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 952,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 355368.4440343029,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.1108100481113035e-12,
+        "rel_P_percent": 6.681183722952877e-10,
+        "rel_T_percent": 1.0122119588423228e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 954,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 330019.83131947194,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.909742295017029e-13,
+        "rel_P_percent": 7.439033715286347e-09,
+        "rel_T_percent": 1.9908524382908912e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 960,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 398362.01490480977,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.664840627799483e-11,
+        "rel_P_percent": 1.3310773617219617e-09,
+        "rel_T_percent": 1.4714366385405294e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 963,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 140230.21053651,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.290467020126739e-13,
+        "rel_P_percent": 8.374399996152512e-11,
+        "rel_T_percent": 6.377352631995889e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 980,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 189497.97157529066,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.6081343384070142e-12,
+        "rel_P_percent": 2.3156206862908161e-10,
+        "rel_T_percent": 4.6425162456422346e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1016,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 138820.07456040292,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.8492990305826662e-12,
+        "rel_P_percent": 5.405079134535558e-09,
+        "rel_T_percent": 6.250899755873823e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1024,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 155566.24308527927,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.338643671830306e-13,
+        "rel_P_percent": 7.680475813404785e-11,
+        "rel_T_percent": 5.047812332177576e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1039,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 120038.95004403952,
+        "converged": true,
+        "iterations": 4,
+        "residual": 3.2731185254599312e-15,
+        "rel_P_percent": 2.6285152811787373e-11,
+        "rel_T_percent": 4.109288402371251e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1050,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 34464.08629584232,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.247042502971734e-12,
+        "rel_P_percent": 4.30713954478605e-10,
+        "rel_T_percent": 2.8226611217065944e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1057,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 295450.00606003014,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0158774781706187e-12,
+        "rel_P_percent": 8.82696713737929e-11,
+        "rel_T_percent": 6.89414024862272e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1060,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 344420.5482617807,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.497207178390085e-12,
+        "rel_P_percent": 1.8018447024280035e-09,
+        "rel_T_percent": 1.611498732440699e-11,
+        "domain_ok": false
+      },
+      {
+        "index": 1067,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 83745.1824870784,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.03162142676321e-13,
+        "rel_P_percent": 6.591101578573307e-11,
+        "rel_T_percent": 3.6435580513805664e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1082,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 372723.04596169724,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.7469148777173817e-12,
+        "rel_P_percent": 2.0586179159411942e-09,
+        "rel_T_percent": 4.5703134430973605e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1094,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 411832.5876831356,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.335656019667701e-12,
+        "rel_P_percent": 2.0596781700744e-10,
+        "rel_T_percent": 1.1295497474269474e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1102,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 207967.74406787503,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.119369272680028e-12,
+        "rel_P_percent": 3.0079749162218465e-10,
+        "rel_T_percent": 1.5724703579722696e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1104,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 262881.54307238344,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.76525270627322e-12,
+        "rel_P_percent": 1.4863605917046975e-10,
+        "rel_T_percent": 4.637123762932347e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1106,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 340549.02415510267,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.9844551592492123e-12,
+        "rel_P_percent": 1.8757413415972183e-10,
+        "rel_T_percent": 6.270045936141115e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1121,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 295238.4223237539,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.394978443786405e-13,
+        "rel_P_percent": 1.318069173848555e-09,
+        "rel_T_percent": 1.7442860761299527e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1134,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 262463.9150374813,
+        "converged": true,
+        "iterations": 3,
+        "residual": 6.152009557233804e-13,
+        "rel_P_percent": 1.7577463859584901e-09,
+        "rel_T_percent": 2.0552946676039315e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1138,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 11175.671551820456,
+        "converged": true,
+        "iterations": 4,
+        "residual": 1.709014858630156e-14,
+        "rel_P_percent": 1.1229135376274403e-11,
+        "rel_T_percent": 2.3229491505860188e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1141,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 379099.03764560685,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.04613471482318e-12,
+        "rel_P_percent": 1.4183503654605984e-09,
+        "rel_T_percent": 3.3941556800077967e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1145,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 167851.0028471925,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.577998889116839e-13,
+        "rel_P_percent": 7.895389525874218e-11,
+        "rel_T_percent": 4.87634772155462e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1149,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 90202.2845317911,
+        "converged": true,
+        "iterations": 4,
+        "residual": 3.710483076894546e-15,
+        "rel_P_percent": 2.711027963938648e-11,
+        "rel_T_percent": 5.195518292679348e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1182,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 241892.2088659387,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.284266228945654e-12,
+        "rel_P_percent": 3.1433671365484573e-10,
+        "rel_T_percent": 2.962010197701545e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1185,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 203188.34811283945,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.773875356404606e-13,
+        "rel_P_percent": 8.737244227157399e-11,
+        "rel_T_percent": 7.007891048810852e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1189,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 188655.8333698122,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.500442474346378e-13,
+        "rel_P_percent": 8.552714434437519e-11,
+        "rel_T_percent": 6.651969859089609e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1198,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 90752.02833307818,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.2394696557967993e-11,
+        "rel_P_percent": 2.799492003938588e-10,
+        "rel_T_percent": 2.1488637260357955e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1212,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 360214.07382781466,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.5149261216370864e-13,
+        "rel_P_percent": 3.2735827464585973e-09,
+        "rel_T_percent": 1.6995135760844014e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1217,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 110213.33682603667,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.183973649443065e-12,
+        "rel_P_percent": 3.0931044940585066e-09,
+        "rel_T_percent": 3.739118156924315e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1219,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 400969.7299451288,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.6472426024820706e-11,
+        "rel_P_percent": 5.14574666630575e-09,
+        "rel_T_percent": 5.869675512679605e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1221,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 369571.6534435633,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.201667211800509e-13,
+        "rel_P_percent": 8.276166103715817e-10,
+        "rel_T_percent": 9.139300454629615e-13,
+        "domain_ok": true
+      },
+      {
+        "index": 1238,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 251503.25691533077,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0040842008056282e-12,
+        "rel_P_percent": 9.044615155830773e-11,
+        "rel_T_percent": 6.441604450782931e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1249,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 342740.93001159636,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.7649190824050456e-12,
+        "rel_P_percent": 1.350273665356485e-09,
+        "rel_T_percent": 1.014575212165873e-11,
+        "domain_ok": false
+      },
+      {
+        "index": 1256,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 353733.1045186667,
+        "converged": true,
+        "iterations": 3,
+        "residual": 6.206184827663694e-13,
+        "rel_P_percent": 1.780471201219886e-09,
+        "rel_T_percent": 1.1534852728173465e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1265,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 83844.20287932629,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.4263546900835327e-11,
+        "rel_P_percent": 3.5955934291636815e-10,
+        "rel_T_percent": 1.6203117586008515e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1271,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 196416.36599401498,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.846398234108503e-12,
+        "rel_P_percent": 1.102514411693717e-09,
+        "rel_T_percent": 2.8636336396708326e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1274,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 318111.9657262012,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.0462047087452e-12,
+        "rel_P_percent": 2.2329446569295675e-10,
+        "rel_T_percent": 1.0174739369342658e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1308,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 367780.40084543504,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.124062200646569e-12,
+        "rel_P_percent": 2.0639094917414557e-09,
+        "rel_T_percent": 1.0824205995130777e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1322,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 193822.50165030576,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.5825159881397494e-12,
+        "rel_P_percent": 2.7955843444563953e-09,
+        "rel_T_percent": 8.00459595536709e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1341,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 174546.05413273993,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.993625738043641e-13,
+        "rel_P_percent": 8.843810308288925e-11,
+        "rel_T_percent": 7.299041205828968e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1342,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 113100.05310791435,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.736719091506057e-13,
+        "rel_P_percent": 7.954316432818869e-11,
+        "rel_T_percent": 6.364474077091011e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1343,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 225140.97025285073,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.791217964916437e-12,
+        "rel_P_percent": 5.0580778065484974e-09,
+        "rel_T_percent": 2.0342135473337603e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1369,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 355777.7180597551,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.5450350084441808e-12,
+        "rel_P_percent": 6.266514601678761e-10,
+        "rel_T_percent": 6.109955286564412e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1373,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 36052.416373656815,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.494236016084445e-12,
+        "rel_P_percent": 8.498782696865855e-10,
+        "rel_T_percent": 7.031340214639896e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1375,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 420361.8071822235,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.6551015419507371e-12,
+        "rel_P_percent": 1.4613781219500618e-10,
+        "rel_T_percent": 8.491855732551324e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1380,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 24427.132472900048,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.9025843659032406e-11,
+        "rel_P_percent": 1.2958235913343692e-08,
+        "rel_T_percent": 3.9818851982435165e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1385,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 74424.0570353387,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.555872087393544e-13,
+        "rel_P_percent": 7.801399710117597e-11,
+        "rel_T_percent": 6.2639689277959616e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1389,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 144831.9198584188,
+        "converged": true,
+        "iterations": 4,
+        "residual": 1.0047450342847178e-15,
+        "rel_P_percent": 9.827789035917011e-11,
+        "rel_T_percent": 3.43139431316976e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1399,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 132325.5247536087,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.31524324421441e-12,
+        "rel_P_percent": 7.283019258707323e-13,
+        "rel_T_percent": 3.787877968935721e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1415,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 227574.3869368937,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.746689562429285e-13,
+        "rel_P_percent": 1.1116966245548223e-08,
+        "rel_T_percent": 6.778899600307938e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1429,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 250351.7231834122,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.8227023067800755e-12,
+        "rel_P_percent": 1.473890618223199e-10,
+        "rel_T_percent": 2.653267948430428e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1439,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 203555.71803251252,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.8041197348460074e-12,
+        "rel_P_percent": 2.086643958682568e-09,
+        "rel_T_percent": 1.3081850059752446e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1443,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 91596.43892950652,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.299323768058721e-12,
+        "rel_P_percent": 5.551286977675534e-10,
+        "rel_T_percent": 2.814558722983452e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1464,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 167857.15370371967,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.495131164833663e-12,
+        "rel_P_percent": 3.6475104495450892e-09,
+        "rel_T_percent": 2.1906898488654554e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1466,
+        "domain": 1,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 303.2104380777953,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.896545961564501e-11,
+        "rel_P_percent": 5.493877037247478e-11,
+        "rel_T_percent": 2.265634058082354e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1467,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 86816.64742536691,
+        "converged": true,
+        "iterations": 4,
+        "residual": 1.7096897856709028e-12,
+        "rel_P_percent": 6.329847582531172e-11,
+        "rel_T_percent": 8.34219929771688e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1474,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 413290.80100362306,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.7661710127108964e-12,
+        "rel_P_percent": 1.6284714119248613e-10,
+        "rel_T_percent": 8.540282596933406e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1482,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 98517.8895008361,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.785026553210277e-12,
+        "rel_P_percent": 1.1488601291645046e-09,
+        "rel_T_percent": 3.428647633768721e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1485,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 122820.79133928881,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.1888015883525566e-11,
+        "rel_P_percent": 3.1835444461827837e-10,
+        "rel_T_percent": 1.2633156586641274e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1506,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 26261.86480691016,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.914108771469045e-11,
+        "rel_P_percent": 2.1324184690638548e-10,
+        "rel_T_percent": 6.903789570609775e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1520,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 408526.2129608803,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.7250991858691367e-13,
+        "rel_P_percent": 2.191379501716383e-09,
+        "rel_T_percent": 9.742970776781547e-13,
+        "domain_ok": true
+      },
+      {
+        "index": 1524,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 86990.19518224742,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.279555165976028e-12,
+        "rel_P_percent": 1.0160937288749223e-09,
+        "rel_T_percent": 2.679841465797746e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1526,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 51452.11792081173,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.2171631588263213e-11,
+        "rel_P_percent": 8.690926094597503e-09,
+        "rel_T_percent": 1.8617149014952908e-09,
+        "domain_ok": true
+      },
+      {
+        "index": 1560,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 283202.80261991266,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0007886513810199e-12,
+        "rel_P_percent": 9.284217635251603e-10,
+        "rel_T_percent": 1.543431219795297e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1581,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 133860.76397800766,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.685898862896584e-12,
+        "rel_P_percent": 8.737718243043028e-09,
+        "rel_T_percent": 2.637169978784317e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1607,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 381276.5468149088,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.162242708626138e-13,
+        "rel_P_percent": 1.942246357482457e-09,
+        "rel_T_percent": 9.313077064308156e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 1612,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 3428.3166354490577,
+        "converged": true,
+        "iterations": 4,
+        "residual": 3.577422203827876e-13,
+        "rel_P_percent": 2.514894388467438e-10,
+        "rel_T_percent": 2.2835795271629605e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1614,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 184860.1266172452,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.481113229190344e-11,
+        "rel_P_percent": 1.9366964071706704e-10,
+        "rel_T_percent": 8.253269665253648e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1624,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 113165.93143463777,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.648707327061611e-12,
+        "rel_P_percent": 6.894681472020215e-09,
+        "rel_T_percent": 1.8256293153942426e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1626,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 218832.85771560261,
+        "converged": true,
+        "iterations": 3,
+        "residual": 6.34293761776316e-11,
+        "rel_P_percent": 5.637724322932254e-10,
+        "rel_T_percent": 1.3737684897910713e-09,
+        "domain_ok": true
+      },
+      {
+        "index": 1634,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 264450.18779470935,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.8004992021708269e-12,
+        "rel_P_percent": 4.084247720051522e-10,
+        "rel_T_percent": 3.900732251154503e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1643,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 216616.0082506971,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.297865254362413e-13,
+        "rel_P_percent": 7.741927239755217e-11,
+        "rel_T_percent": 7.492583910625688e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1646,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 120356.88541052632,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.552911547007479e-13,
+        "rel_P_percent": 7.818391084775222e-11,
+        "rel_T_percent": 6.114670444226187e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1649,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 376633.5688365833,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.092036646149451e-13,
+        "rel_P_percent": 8.248505616193837e-10,
+        "rel_T_percent": 8.998316386593318e-13,
+        "domain_ok": true
+      },
+      {
+        "index": 1653,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 413184.67734984687,
+        "converged": true,
+        "iterations": 3,
+        "residual": 8.551771901894099e-13,
+        "rel_P_percent": 6.464411925943447e-11,
+        "rel_T_percent": 9.212346643875773e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1654,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 113942.74594319749,
+        "converged": true,
+        "iterations": 4,
+        "residual": 4.81476200672679e-14,
+        "rel_P_percent": 2.69336611776861e-11,
+        "rel_T_percent": 4.960102636153062e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1656,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 165701.13394307313,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.836155856381742e-11,
+        "rel_P_percent": 6.384719247417414e-10,
+        "rel_T_percent": 7.009883514106664e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1660,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 257801.91899567103,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.874793536951418e-13,
+        "rel_P_percent": 8.837033224329276e-11,
+        "rel_T_percent": 6.835996827955622e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1666,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 370752.9715226687,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.088272450639202e-12,
+        "rel_P_percent": 1.2383655737990772e-09,
+        "rel_T_percent": 8.332026002042601e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1668,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 239547.24021988513,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.804849126311798e-13,
+        "rel_P_percent": 6.643123515077999e-10,
+        "rel_T_percent": 1.740860482482463e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1672,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 402227.61759040697,
+        "converged": true,
+        "iterations": 3,
+        "residual": 7.44126798621426e-13,
+        "rel_P_percent": 1.880822125049728e-09,
+        "rel_T_percent": 7.193324047371117e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 1681,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 216774.77679957802,
+        "converged": true,
+        "iterations": 4,
+        "residual": 4.027751413667749e-16,
+        "rel_P_percent": 5.6007825370354403e-11,
+        "rel_T_percent": 5.251902880958883e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1731,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 347720.94696854637,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.1558286731380439e-12,
+        "rel_P_percent": 1.6079912784711002e-09,
+        "rel_T_percent": 1.2706877660241081e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1738,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 56167.19917475961,
+        "converged": true,
+        "iterations": 3,
+        "residual": 5.718045310695739e-11,
+        "rel_P_percent": 4.201892030168858e-10,
+        "rel_T_percent": 1.9149611793646005e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1754,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 75918.50144027163,
+        "converged": true,
+        "iterations": 4,
+        "residual": 3.6418841796619754e-15,
+        "rel_P_percent": 5.522797168761013e-11,
+        "rel_T_percent": 8.703874758646776e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1755,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 220018.73826964476,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.7671493173440252e-12,
+        "rel_P_percent": 1.8118807334650714e-10,
+        "rel_T_percent": 2.3903267859008288e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1763,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 109937.77731040923,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.3219647096844097e-12,
+        "rel_P_percent": 2.5248127502129987e-09,
+        "rel_T_percent": 2.6432343080494027e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1765,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 373972.90478810266,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.735587048840772e-12,
+        "rel_P_percent": 3.1389575210836296e-09,
+        "rel_T_percent": 6.217315476004222e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1768,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 292721.0253670606,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.8072318216941044e-12,
+        "rel_P_percent": 5.533607095663703e-10,
+        "rel_T_percent": 1.3866829790570425e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1770,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 67446.14318788963,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.2461070586552305e-11,
+        "rel_P_percent": 7.963378414692463e-10,
+        "rel_T_percent": 8.964999167570095e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1802,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 383284.92387324874,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.960116385705339e-12,
+        "rel_P_percent": 3.3601076606056664e-09,
+        "rel_T_percent": 4.128619334524579e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1814,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 40707.15649498842,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.8079011337481935e-12,
+        "rel_P_percent": 5.580589590321983e-10,
+        "rel_T_percent": 2.7165495791098072e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1817,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 380856.97613660514,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.2297782882319933e-12,
+        "rel_P_percent": 2.0989759703806517e-09,
+        "rel_T_percent": 1.2247020780573066e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1833,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 270620.2975999071,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.127227636551606e-12,
+        "rel_P_percent": 1.0008560479715377e-10,
+        "rel_T_percent": 6.832177068189956e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1864,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 384428.1614518098,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.58037637126058e-13,
+        "rel_P_percent": 1.9541939943672908e-09,
+        "rel_T_percent": 9.389037489716512e-13,
+        "domain_ok": false
+      },
+      {
+        "index": 1869,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 216267.6361918155,
+        "converged": true,
+        "iterations": 3,
+        "residual": 3.3149305301368637e-12,
+        "rel_P_percent": 1.0688862392326843e-09,
+        "rel_T_percent": 1.3760749552317876e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1871,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 232554.3281186225,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.0428655068090127e-12,
+        "rel_P_percent": 9.191737638795598e-11,
+        "rel_T_percent": 6.806899009386962e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1890,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 190631.03832636334,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.934326585113857e-13,
+        "rel_P_percent": 4.873826110577991e-10,
+        "rel_T_percent": 2.7425438971998603e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 1893,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 141375.71206657475,
+        "converged": true,
+        "iterations": 4,
+        "residual": 3.4996472203901955e-15,
+        "rel_P_percent": 7.667331452078905e-10,
+        "rel_T_percent": 1.1930259649309145e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1904,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 407122.32048236683,
+        "converged": true,
+        "iterations": 4,
+        "residual": 1.5518613580405367e-16,
+        "rel_P_percent": 1.512815216043484e-14,
+        "rel_T_percent": 0.0,
+        "domain_ok": true
+      },
+      {
+        "index": 1910,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 95465.87169203589,
+        "converged": true,
+        "iterations": 4,
+        "residual": 2.591319332214028e-15,
+        "rel_P_percent": 1.2729510013632323e-11,
+        "rel_T_percent": 1.6377939568087545e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 1919,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 343074.885506997,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.556641889477953e-12,
+        "rel_P_percent": 1.4750414501017006e-09,
+        "rel_T_percent": 4.54987757789071e-12,
+        "domain_ok": false
+      },
+      {
+        "index": 1959,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 233260.03416773252,
+        "converged": true,
+        "iterations": 3,
+        "residual": 1.2182531121782122e-11,
+        "rel_P_percent": 4.2821146808699806e-10,
+        "rel_T_percent": 2.545990127889916e-10,
+        "domain_ok": true
+      },
+      {
+        "index": 1987,
+        "domain": 0,
+        "strata": [
+          "first_attempt_failed"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 344272.79761865345,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.382497808331082e-12,
+        "rel_P_percent": 1.9258004633085985e-09,
+        "rel_T_percent": 1.0255126152911052e-11,
+        "domain_ok": false
+      },
+      {
+        "index": 2011,
+        "domain": 0,
+        "strata": [
+          "liquid"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 334376.6467633522,
+        "converged": true,
+        "iterations": 3,
+        "residual": 4.151215200731573e-13,
+        "rel_P_percent": 9.202735032639002e-10,
+        "rel_T_percent": 1.410067833969435e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 2012,
+        "domain": 2,
+        "strata": [
+          "first_attempt_failed",
+          "two_phase"
+        ],
+        "first_attempt_failed": true,
+        "abs_e": 290738.5354583983,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.4145670011508758e-11,
+        "rel_P_percent": 2.5331903895351503e-06,
+        "rel_T_percent": 6.755599452725665e-07,
+        "domain_ok": true
+      },
+      {
+        "index": 2027,
+        "domain": 2,
+        "strata": [
+          "two_phase_boundary"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 148860.18215540858,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.022433218172027e-12,
+        "rel_P_percent": 2.703666077030925e-09,
+        "rel_T_percent": 1.9624887742385303e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 2028,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 206331.73536279137,
+        "converged": true,
+        "iterations": 3,
+        "residual": 9.918952696496554e-13,
+        "rel_P_percent": 8.432886873972411e-11,
+        "rel_T_percent": 7.448259843028928e-12,
+        "domain_ok": true
+      },
+      {
+        "index": 2036,
+        "domain": 1,
+        "strata": [
+          "vapour"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 407705.61409463384,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.0196365883350626e-11,
+        "rel_P_percent": 1.6382225365829457e-09,
+        "rel_T_percent": 3.5133886595075064e-11,
+        "domain_ok": true
+      },
+      {
+        "index": 2041,
+        "domain": 2,
+        "strata": [
+          "two_phase"
+        ],
+        "first_attempt_failed": false,
+        "abs_e": 235056.0716354347,
+        "converged": true,
+        "iterations": 3,
+        "residual": 2.0892831685268823e-12,
+        "rel_P_percent": 2.834341240444348e-10,
+        "rel_T_percent": 1.8730751088620922e-11,
+        "domain_ok": true
+      }
+    ]
+  },
+  "noise": {
+    "n": 512,
+    "seed": 0,
+    "cases": [
+      {
+        "label": "clean",
+        "sigma": 0.0,
+        "converged_percent": 96.484375,
+        "post_newton_rel_P_percent": {
+          "n": 494,
+          "median": 1.2837544959215e-10,
+          "p95": 1.1591913374061606e-08,
+          "max": 1.2244376374010408e-06
+        },
+        "post_newton_rel_T_percent": {
+          "n": 494,
+          "median": 1.7051838180048452e-11,
+          "p95": 1.1026931184895346e-09,
+          "max": 6.39452257393102e-09
+        }
+      },
+      {
+        "label": "0.1",
+        "sigma": 0.001,
+        "converged_percent": 94.7265625,
+        "post_newton_rel_P_percent": {
+          "n": 485,
+          "median": 0.09732934270994194,
+          "p95": 3.688035445950031,
+          "max": 60.722424801830506
+        },
+        "post_newton_rel_T_percent": {
+          "n": 485,
+          "median": 0.016795973206482913,
+          "p95": 0.09797013065203451,
+          "max": 0.21139590412165646
+        }
+      },
+      {
+        "label": "1",
+        "sigma": 0.01,
+        "converged_percent": 93.359375,
+        "post_newton_rel_P_percent": {
+          "n": 478,
+          "median": 0.9610887312677142,
+          "p95": 32.155894061454426,
+          "max": 722.1480344276339
+        },
+        "post_newton_rel_T_percent": {
+          "n": 478,
+          "median": 0.16896232896786556,
+          "p95": 0.9154747054613976,
+          "max": 2.380629957738408
+        }
+      }
+    ]
+  },
+  "checkpoint": {
+    "epoch": 148
+  }
+}

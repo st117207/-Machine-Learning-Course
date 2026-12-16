@@ -1,0 +1,44 @@
+# Stage C: single source of truth for every thesis number.
+#
+# All tables (3-7) and the conclusion numbers are computed ONLY from the
+# deterministic per-point caches in results/cache/* (written by
+# scripts/run_eval.py) plus the network predictions (which are deterministic
+# under torch.no_grad()).  Nothing here depends on wall-clock time.
+
+test_data: data/test_2048.npz
+cache_dir: results/cache
+out_dir: results/tables
+
+# Names in results/cache/<name>.npz.  "main" is the canonical run (λ = 1e-3).
+main: main
+baseline: baseline
+ablation:
+  "0": ablation_0
+  "1e-4": ablation_1e-4
+  "1e-3": ablation_1e-3
+  "1e-2": ablation_1e-2
+knn: knn
+sn: sn
+
+# Checkpoints (for regression metrics and diagnostics, which need predictions).
+checkpoints:
+  main: models/best.pt
+  baseline: models/baseline_no_pinn.pt
+  ablation_0: runs/lambda_ablation/lambda_0/best.pt
+  ablation_1e-4: runs/lambda_ablation/lambda_1e-4/best.pt
+  ablation_1e-3: models/best.pt
+  ablation_1e-2: runs/lambda_ablation/lambda_1e-2/best.pt
+
+# Deterministic budget (must match eval.yaml).
+newton:
+  tol: 1.0e-10
+  max_iter: 30
+  max_flash_calls: 800
+  max_inner_iter: 1000000
+
+# Stratified subset used for diagnostics (matches src/multiseed.py).
+subset:
+  liquid: 64
+  vapour: 64
+  two_phase: 128
+  seed: 20241209

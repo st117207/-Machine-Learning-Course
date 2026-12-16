@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Классический метод Ньютона (холодный старт, как в табл.~2 из~[1]) и \mbox{Neural-Newton} (PINN-CNNN) на одной тестовой выборке ($n=2048$, допуск $10^{-10}$)}
+\label{tab:newton}
+\begin{tabular}{lcccccc}
+\toprule
+Метод & $f_{\mathrm{div}}^1$, \% & $f_{\mathrm{div}}^2$, \% & Итераций & Время, мс & Время, мс & RTF \\
+ & & & & (медиана) & (среднее) & \\
+\midrule
+Standalone Newton & --- & --- & --- & --- & --- & --- \\
+Neural-Newton & 1.4 & 0.0 & 4.28 & 305 & 2990 & 87 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize Одна прямая задача (флеш): 34.4~мс (медиана). RTF~--- отношение среднего времени обращения к медиане времени одного прямого расчёта. Время только сети на одну точку: 0.15~мс (RTF$_{\mathrm{single}}=4.5\cdot10^{-3}$); в батче $N=1024$: RTF$_{\mathrm{batch}}=6.2\cdot10^{-5}$. Время обращения усреднено по сошедшимся точкам.}
+\end{table}

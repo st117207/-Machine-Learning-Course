@@ -1,0 +1,104 @@
+{
+  "model": "C:\\Users\\dima4\\Documents\\Курсовая\\models\\best.pt",
+  "test_data": "C:\\Users\\dima4\\Documents\\Курсовая\\data\\test_2048.npz",
+  "max_flash_calls": 800,
+  "max_inner_iter": 1000000,
+  "emergency_budget_s": 300.0,
+  "reference": "workers0_run0",
+  "all_identical": true,
+  "canonical": {
+    "n": 2048,
+    "converged_first": 1948,
+    "converged_final": 1977,
+    "f_div_1_percent": 4.8828125,
+    "f_div_2_percent": 3.466796875,
+    "per_domain": {
+      "liquid": {
+        "n": 512,
+        "converged_first": 444,
+        "converged_final": 444,
+        "f_div_1_percent": 13.28125,
+        "f_div_2_percent": 13.28125
+      },
+      "vapour": {
+        "n": 512,
+        "converged_first": 510,
+        "converged_final": 510,
+        "f_div_1_percent": 0.390625,
+        "f_div_2_percent": 0.390625
+      },
+      "two_phase": {
+        "n": 1024,
+        "converged_first": 994,
+        "converged_final": 1023,
+        "f_div_1_percent": 2.9296875,
+        "f_div_2_percent": 0.09765625
+      }
+    }
+  },
+  "comparisons": {
+    "workers0_run0": {
+      "n": 2048,
+      "flag_mismatches": 0,
+      "iteration_mismatches": 0,
+      "flash_mismatches": 0,
+      "pt_mismatches": 0,
+      "hash": "d5b00eec450b2332ddca0c33ae0ae42fe4b15d9d0e2f57b1565d0b89d142b5bd",
+      "identical_to_ref": true
+    },
+    "workers4_run1": {
+      "n": 2048,
+      "flag_mismatches": 0,
+      "iteration_mismatches": 0,
+      "flash_mismatches": 0,
+      "pt_mismatches": 0,
+      "hash": "0952c28ff06027ee5a8f15f1f7a3ba5cbe762c0201bdd1e550f1a059245b3abf",
+      "identical_to_ref": true
+    },
+    "workers4_run2": {
+      "n": 2048,
+      "flag_mismatches": 0,
+      "iteration_mismatches": 0,
+      "flash_mismatches": 0,
+      "pt_mismatches": 0,
+      "hash": "0952c28ff06027ee5a8f15f1f7a3ba5cbe762c0201bdd1e550f1a059245b3abf",
+      "identical_to_ref": true
+    },
+    "workers4_run3": {
+      "n": 2048,
+      "flag_mismatches": 0,
+      "iteration_mismatches": 0,
+      "flash_mismatches": 0,
+      "pt_mismatches": 0,
+      "hash": "0952c28ff06027ee5a8f15f1f7a3ba5cbe762c0201bdd1e550f1a059245b3abf",
+      "identical_to_ref": true
+    },
+    "workers10_run1": {
+      "n": 2048,
+      "flag_mismatches": 0,
+      "iteration_mismatches": 0,
+      "flash_mismatches": 0,
+      "pt_mismatches": 0,
+      "hash": "0952c28ff06027ee5a8f15f1f7a3ba5cbe762c0201bdd1e550f1a059245b3abf",
+      "identical_to_ref": true
+    },
+    "workers10_run2": {
+      "n": 2048,
+      "flag_mismatches": 0,
+      "iteration_mismatches": 0,
+      "flash_mismatches": 0,
+      "pt_mismatches": 0,
+      "hash": "0952c28ff06027ee5a8f15f1f7a3ba5cbe762c0201bdd1e550f1a059245b3abf",
+      "identical_to_ref": true
+    },
+    "workers10_run3": {
+      "n": 2048,
+      "flag_mismatches": 0,
+      "iteration_mismatches": 0,
+      "flash_mismatches": 0,
+      "pt_mismatches": 0,
+      "hash": "0952c28ff06027ee5a8f15f1f7a3ba5cbe762c0201bdd1e550f1a059245b3abf",
+      "identical_to_ref": true
+    }
+  }
+}

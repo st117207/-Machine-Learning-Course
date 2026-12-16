@@ -1,0 +1,29 @@
+{
+ "test_2048": {
+  "N": 2048,
+  "total_mismatch": 70,
+  "frac": 0.0341796875,
+  "subsets_200_n": 2000,
+  "seed": 0,
+  "min_mismatch_in_200": 0,
+  "median_mismatch_in_200": 7.0,
+  "max_mismatch_in_200": 17,
+  "expected_in_200": 6.8359375
+ },
+ "heldout": {
+  "N": 256,
+  "total_mismatch": 9,
+  "frac": 0.03515625,
+  "subsets_200_n": 2000,
+  "seed": 0,
+  "min_mismatch_in_200": 3,
+  "median_mismatch_in_200": 7.0,
+  "max_mismatch_in_200": 9,
+  "expected_in_200": 7.03125
+ },
+ "smoke": {
+  "N": 100,
+  "total_mismatch": 28,
+  "frac": 0.28
+ }
+}

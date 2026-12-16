@@ -1,0 +1,354 @@
+{
+ "degenerate_feeds": [
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 0.0,
+   "T": 300.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 0.0,
+   "T": 300.0,
+   "P_bar": 30.0
+  },
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 0.0,
+   "T": 250.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 0.0,
+   "T": 450.0,
+   "P_bar": 100.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -8.597567102689814e-25,
+   "finite": true,
+   "z1": 1e-12,
+   "T": 300.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -3.4461322684352958e-25,
+   "finite": true,
+   "z1": 1e-12,
+   "T": 300.0,
+   "P_bar": 30.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -6.5725203057766245e-25,
+   "finite": true,
+   "z1": 1e-12,
+   "T": 250.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -5.897504706805369e-25,
+   "finite": true,
+   "z1": 1e-12,
+   "T": 450.0,
+   "P_bar": 100.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -2.2065904658542985e-17,
+   "finite": true,
+   "z1": 1e-06,
+   "T": 300.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -2.0941470779251022e-17,
+   "finite": true,
+   "z1": 1e-06,
+   "T": 300.0,
+   "P_bar": 30.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -1.8369306075900572e-17,
+   "finite": true,
+   "z1": 1e-06,
+   "T": 250.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -4.776885553769796e-16,
+   "finite": true,
+   "z1": 1e-06,
+   "T": 450.0,
+   "P_bar": 100.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -6.503242389189035e-18,
+   "finite": true,
+   "z1": 0.999999,
+   "T": 300.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -2.3645574382479336e-16,
+   "finite": true,
+   "z1": 0.999999,
+   "T": 300.0,
+   "P_bar": 30.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -1.0302869668711578e-17,
+   "finite": true,
+   "z1": 0.999999,
+   "T": 250.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -1.524949333202617e-16,
+   "finite": true,
+   "z1": 0.999999,
+   "T": 450.0,
+   "P_bar": 100.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -1.1102230256898367e-16,
+   "finite": true,
+   "z1": 0.999999999999,
+   "T": 300.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -1.1102208475692646e-16,
+   "finite": true,
+   "z1": 0.999999999999,
+   "T": 300.0,
+   "P_bar": 30.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -1.110223026329311e-16,
+   "finite": true,
+   "z1": 0.999999999999,
+   "T": 250.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [],
+   "tpd": -1.1102226453802507e-16,
+   "finite": true,
+   "z1": 0.999999999999,
+   "T": 450.0,
+   "P_bar": 100.0
+  },
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 1.0,
+   "T": 300.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 1.0,
+   "T": 300.0,
+   "P_bar": 30.0
+  },
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 1.0,
+   "T": 250.0,
+   "P_bar": 1.0
+  },
+  {
+   "ok": true,
+   "warnings": [
+    "divide by zero encountered in log",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract",
+    "divide by zero encountered in log",
+    "invalid value encountered in subtract"
+   ],
+   "tpd": Infinity,
+   "finite": false,
+   "z1": 1.0,
+   "T": 450.0,
+   "P_bar": 100.0
+  }
+ ],
+ "injected_ZeroDivisionError": {
+  "ok": false,
+  "exc": "ZeroDivisionError",
+  "msg": "injected",
+  "warnings": []
+ },
+ "injected_in_flash": {
+  "ok": false,
+  "exc": "ZeroDivisionError",
+  "msg": "injected",
+  "warnings": []
+ },
+ "lnphi_range": {
+  "max_abs_lnphi": 9.508326131548213,
+  "n_over_700": 0,
+  "n": 4000
+ },
+ "trial_weight_range": {
+  "min_w": 4.031114402087534e-05,
+  "n_exact_zero_hits": 0,
+  "n_trials": 3000
+ },
+ "max_iter_exhausted": {
+  "n_probe": 3,
+  "examples": [
+   {
+    "i": 1526,
+    "T": 410.23600920769786,
+    "P_bar": 203.0671252436731,
+    "z1": 0.8162280533162573,
+    "tpd": 8.782706601694485e-09,
+    "iters": 300,
+    "dnorm": 8.529482729890958e-06
+   },
+   {
+    "i": 1554,
+    "T": 272.5389947147343,
+    "P_bar": 256.2957587976081,
+    "z1": 0.9009059264043721,
+    "tpd": 7.651571938932546e-07,
+    "iters": 300,
+    "dnorm": 3.4461581913253214e-05
+   },
+   {
+    "i": 1820,
+    "T": 419.6182166408758,
+    "P_bar": 156.00605592136108,
+    "z1": 0.8157862567138311,
+    "tpd": 3.210447207358027e-11,
+    "iters": 300,
+    "dnorm": 6.923306000716778e-07
+   }
+  ]
+ }
+}

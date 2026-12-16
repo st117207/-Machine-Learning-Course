@@ -1,0 +1,205 @@
+[train] device=cpu, generation workers=8
+[train] model hidden layers=[64, 128, 128, 64], lambda_cls=0.01, lambda_pinn=0.0
+[train] trainable parameters: 33,734
+[train] train: 32768 samples, two-phase fraction 0.500, 193.8 s
+[train] validation: 8192 samples, two-phase fraction 0.500, 54.1 s
+[   1/150] train loss=0.01446 mse=0.00960 ce=0.4960 phys=6.929e-01 acc=0.844 | val loss=0.00615 mse=0.00421 acc=0.947 | 19.35 s
+         new best checkpoint (val score=0.006150)
+[   2/150] train loss=0.00445 mse=0.00316 ce=0.1321 phys=5.245e-01 acc=0.958 | val loss=0.00301 mse=0.00214 acc=0.977 | 19.17 s
+         new best checkpoint (val score=0.003014)
+[   3/150] train loss=0.00263 mse=0.00192 ce=0.0724 phys=4.254e-01 acc=0.978 | val loss=0.00200 mse=0.00146 acc=0.986 | 19.19 s
+         new best checkpoint (val score=0.001998)
+[   4/150] train loss=0.00190 mse=0.00143 ce=0.0480 phys=4.698e-01 acc=0.985 | val loss=0.00263 mse=0.00176 acc=0.982 | 19.10 s
+[   5/150] train loss=0.00156 mse=0.00120 ce=0.0374 phys=5.542e-01 acc=0.989 | val loss=0.00129 mse=0.00102 acc=0.990 | 19.08 s
+         new best checkpoint (val score=0.001291)
+[   6/150] train loss=0.00128 mse=0.00101 ce=0.0278 phys=5.827e-01 acc=0.992 | val loss=0.00110 mse=0.00085 acc=0.995 | 19.36 s
+         new best checkpoint (val score=0.001102)
+[   7/150] train loss=0.00117 mse=0.00094 ce=0.0242 phys=5.933e-01 acc=0.992 | val loss=0.00097 mse=0.00080 acc=0.994 | 18.84 s
+         new best checkpoint (val score=0.000972)
+[   8/150] train loss=0.00118 mse=0.00095 ce=0.0239 phys=6.192e-01 acc=0.993 | val loss=0.00126 mse=0.00100 acc=0.998 | 18.69 s
+[   9/150] train loss=0.00099 mse=0.00082 ce=0.0182 phys=6.122e-01 acc=0.995 | val loss=0.00081 mse=0.00067 acc=0.995 | 18.70 s
+         new best checkpoint (val score=0.000810)
+[  10/150] train loss=0.00094 mse=0.00079 ce=0.0155 phys=6.021e-01 acc=0.995 | val loss=0.00072 mse=0.00061 acc=0.996 | 18.49 s
+         new best checkpoint (val score=0.000716)
+[train] train (regen 1): 32768 samples, two-phase fraction 0.500, 191.3 s
+[  11/150] train loss=0.00081 mse=0.00068 ce=0.0132 phys=6.862e-01 acc=0.996 | val loss=0.00072 mse=0.00064 acc=0.997 | 19.02 s
+[  12/150] train loss=0.00081 mse=0.00069 ce=0.0129 phys=6.835e-01 acc=0.996 | val loss=0.00082 mse=0.00071 acc=0.998 | 18.91 s
+[  13/150] train loss=0.00089 mse=0.00074 ce=0.0157 phys=7.107e-01 acc=0.995 | val loss=0.00059 mse=0.00052 acc=0.999 | 18.86 s
+         new best checkpoint (val score=0.000592)
+[  14/150] train loss=0.00068 mse=0.00059 ce=0.0094 phys=6.928e-01 acc=0.998 | val loss=0.00096 mse=0.00078 acc=0.997 | 18.89 s
+[  15/150] train loss=0.00072 mse=0.00062 ce=0.0105 phys=6.978e-01 acc=0.997 | val loss=0.00060 mse=0.00053 acc=0.997 | 18.33 s
+[  16/150] train loss=0.00064 mse=0.00055 ce=0.0089 phys=7.095e-01 acc=0.998 | val loss=0.00056 mse=0.00052 acc=0.998 | 18.70 s
+         new best checkpoint (val score=0.000563)
+[  17/150] train loss=0.00088 mse=0.00073 ce=0.0156 phys=7.330e-01 acc=0.996 | val loss=0.00054 mse=0.00050 acc=0.999 | 18.57 s
+         new best checkpoint (val score=0.000544)
+[  18/150] train loss=0.00058 mse=0.00052 ce=0.0069 phys=7.341e-01 acc=0.998 | val loss=0.00054 mse=0.00049 acc=0.998 | 17.86 s
+         new best checkpoint (val score=0.000538)
+[  19/150] train loss=0.00069 mse=0.00059 ce=0.0111 phys=7.471e-01 acc=0.997 | val loss=0.00051 mse=0.00047 acc=0.999 | 17.21 s
+         new best checkpoint (val score=0.000512)
+[  20/150] train loss=0.00051 mse=0.00047 ce=0.0051 phys=7.218e-01 acc=0.999 | val loss=0.00045 mse=0.00042 acc=1.000 | 17.28 s
+         new best checkpoint (val score=0.000449)
+[train] train (regen 2): 32768 samples, two-phase fraction 0.500, 199.6 s
+[  21/150] train loss=0.00074 mse=0.00063 ce=0.0110 phys=7.019e-01 acc=0.997 | val loss=0.00047 mse=0.00045 acc=0.999 | 18.97 s
+[  22/150] train loss=0.00060 mse=0.00054 ce=0.0066 phys=6.810e-01 acc=0.998 | val loss=0.00061 mse=0.00056 acc=1.000 | 18.78 s
+[  23/150] train loss=0.00100 mse=0.00077 ce=0.0236 phys=7.052e-01 acc=0.995 | val loss=0.00047 mse=0.00044 acc=1.000 | 18.44 s
+[  24/150] train loss=0.00055 mse=0.00049 ce=0.0073 phys=6.837e-01 acc=0.998 | val loss=0.00111 mse=0.00095 acc=0.994 | 18.06 s
+[  25/150] train loss=0.00056 mse=0.00050 ce=0.0069 phys=6.929e-01 acc=0.998 | val loss=0.00047 mse=0.00044 acc=0.999 | 18.19 s
+[  26/150] train loss=0.00057 mse=0.00050 ce=0.0073 phys=7.060e-01 acc=0.998 | val loss=0.00049 mse=0.00045 acc=0.999 | 18.51 s
+[  27/150] train loss=0.00058 mse=0.00051 ce=0.0073 phys=7.083e-01 acc=0.998 | val loss=0.00050 mse=0.00045 acc=0.999 | 18.60 s
+[  28/150] train loss=0.00069 mse=0.00057 ce=0.0125 phys=7.131e-01 acc=0.997 | val loss=0.00043 mse=0.00041 acc=1.000 | 18.96 s
+         new best checkpoint (val score=0.000427)
+[  29/150] train loss=0.00062 mse=0.00054 ce=0.0083 phys=7.332e-01 acc=0.997 | val loss=0.00045 mse=0.00043 acc=1.000 | 18.99 s
+[  30/150] train loss=0.00045 mse=0.00041 ce=0.0039 phys=7.124e-01 acc=0.999 | val loss=0.00038 mse=0.00037 acc=1.000 | 20.24 s
+         new best checkpoint (val score=0.000383)
+[train] train (regen 3): 32768 samples, two-phase fraction 0.500, 203.7 s
+[  31/150] train loss=0.00053 mse=0.00047 ce=0.0062 phys=7.392e-01 acc=0.998 | val loss=0.00037 mse=0.00035 acc=0.999 | 20.63 s
+         new best checkpoint (val score=0.000373)
+[  32/150] train loss=0.00049 mse=0.00044 ce=0.0050 phys=7.545e-01 acc=0.999 | val loss=0.00045 mse=0.00041 acc=0.999 | 20.44 s
+[  33/150] train loss=0.00059 mse=0.00053 ce=0.0066 phys=7.824e-01 acc=0.998 | val loss=0.00044 mse=0.00041 acc=1.000 | 20.83 s
+[  34/150] train loss=0.00041 mse=0.00039 ce=0.0031 phys=7.453e-01 acc=0.999 | val loss=0.00038 mse=0.00036 acc=0.999 | 19.54 s
+[  35/150] train loss=0.00050 mse=0.00045 ce=0.0054 phys=7.733e-01 acc=0.999 | val loss=0.00056 mse=0.00052 acc=0.999 | 18.51 s
+[  36/150] train loss=0.00045 mse=0.00041 ce=0.0037 phys=7.791e-01 acc=0.999 | val loss=0.00046 mse=0.00040 acc=0.999 | 17.66 s
+[  37/150] train loss=0.00095 mse=0.00071 ce=0.0241 phys=8.070e-01 acc=0.996 | val loss=0.00045 mse=0.00042 acc=0.999 | 17.57 s
+[  38/150] train loss=0.00040 mse=0.00037 ce=0.0032 phys=7.670e-01 acc=0.999 | val loss=0.00036 mse=0.00034 acc=1.000 | 17.71 s
+         new best checkpoint (val score=0.000356)
+[  39/150] train loss=0.00036 mse=0.00034 ce=0.0027 phys=7.762e-01 acc=0.999 | val loss=0.00035 mse=0.00032 acc=1.000 | 17.39 s
+         new best checkpoint (val score=0.000347)
+[  40/150] train loss=0.00049 mse=0.00044 ce=0.0051 phys=7.765e-01 acc=0.999 | val loss=0.00068 mse=0.00066 acc=1.000 | 17.40 s
+[train] train (regen 4): 32768 samples, two-phase fraction 0.500, 188.4 s
+[  41/150] train loss=0.00049 mse=0.00044 ce=0.0056 phys=7.548e-01 acc=0.998 | val loss=0.00105 mse=0.00085 acc=0.997 | 17.48 s
+[  42/150] train loss=0.00041 mse=0.00038 ce=0.0032 phys=7.590e-01 acc=0.999 | val loss=0.00034 mse=0.00032 acc=1.000 | 17.36 s
+         new best checkpoint (val score=0.000338)
+[  43/150] train loss=0.00080 mse=0.00062 ce=0.0180 phys=7.585e-01 acc=0.996 | val loss=0.00040 mse=0.00038 acc=1.000 | 17.58 s
+[  44/150] train loss=0.00036 mse=0.00033 ce=0.0030 phys=7.385e-01 acc=0.999 | val loss=0.00030 mse=0.00028 acc=1.000 | 17.46 s
+         new best checkpoint (val score=0.000298)
+[  45/150] train loss=0.00043 mse=0.00039 ce=0.0043 phys=7.524e-01 acc=0.999 | val loss=0.00031 mse=0.00030 acc=1.000 | 17.80 s
+[  46/150] train loss=0.00047 mse=0.00042 ce=0.0056 phys=7.585e-01 acc=0.998 | val loss=0.00045 mse=0.00041 acc=0.999 | 17.62 s
+[  47/150] train loss=0.00039 mse=0.00036 ce=0.0036 phys=7.594e-01 acc=0.999 | val loss=0.00038 mse=0.00034 acc=1.000 | 17.45 s
+[  48/150] train loss=0.00045 mse=0.00040 ce=0.0049 phys=7.632e-01 acc=0.999 | val loss=0.00034 mse=0.00033 acc=1.000 | 17.57 s
+[  49/150] train loss=0.00051 mse=0.00044 ce=0.0072 phys=7.641e-01 acc=0.998 | val loss=0.00056 mse=0.00055 acc=1.000 | 17.31 s
+[  50/150] train loss=0.00054 mse=0.00046 ce=0.0080 phys=7.643e-01 acc=0.998 | val loss=0.00042 mse=0.00038 acc=0.998 | 17.34 s
+[train] train (regen 5): 32768 samples, two-phase fraction 0.500, 195.2 s
+[  51/150] train loss=0.00034 mse=0.00032 ce=0.0019 phys=7.645e-01 acc=1.000 | val loss=0.00032 mse=0.00030 acc=1.000 | 24.83 s
+[  52/150] train loss=0.00050 mse=0.00045 ce=0.0057 phys=8.014e-01 acc=0.998 | val loss=0.00121 mse=0.00096 acc=0.989 | 22.54 s
+[  53/150] train loss=0.00036 mse=0.00033 ce=0.0031 phys=7.677e-01 acc=0.999 | val loss=0.00030 mse=0.00028 acc=0.999 | 23.47 s
+[  54/150] train loss=0.00046 mse=0.00041 ce=0.0053 phys=7.756e-01 acc=0.999 | val loss=0.00029 mse=0.00028 acc=1.000 | 23.30 s
+         new best checkpoint (val score=0.000291)
+[  55/150] train loss=0.00035 mse=0.00033 ce=0.0029 phys=7.861e-01 acc=0.999 | val loss=0.00031 mse=0.00030 acc=1.000 | 19.74 s
+[  56/150] train loss=0.00036 mse=0.00034 ce=0.0025 phys=7.751e-01 acc=0.999 | val loss=0.00029 mse=0.00027 acc=1.000 | 18.83 s
+         new best checkpoint (val score=0.000289)
+[  57/150] train loss=0.00058 mse=0.00047 ce=0.0106 phys=8.136e-01 acc=0.998 | val loss=0.00036 mse=0.00035 acc=1.000 | 18.73 s
+[  58/150] train loss=0.00031 mse=0.00030 ce=0.0018 phys=7.692e-01 acc=1.000 | val loss=0.00029 mse=0.00028 acc=1.000 | 20.22 s
+[  59/150] train loss=0.00037 mse=0.00035 ce=0.0026 phys=8.062e-01 acc=0.999 | val loss=0.00043 mse=0.00040 acc=0.999 | 23.24 s
+[  60/150] train loss=0.00035 mse=0.00033 ce=0.0025 phys=7.707e-01 acc=0.999 | val loss=0.00024 mse=0.00023 acc=1.000 | 23.26 s
+         new best checkpoint (val score=0.000240)
+[train] train (regen 6): 32768 samples, two-phase fraction 0.500, 230.9 s
+[  61/150] train loss=0.00068 mse=0.00055 ce=0.0129 phys=8.102e-01 acc=0.997 | val loss=0.00066 mse=0.00064 acc=1.000 | 23.54 s
+[  62/150] train loss=0.00043 mse=0.00038 ce=0.0051 phys=7.873e-01 acc=0.999 | val loss=0.00097 mse=0.00079 acc=0.992 | 18.14 s
+[  63/150] train loss=0.00042 mse=0.00039 ce=0.0035 phys=7.906e-01 acc=0.999 | val loss=0.00032 mse=0.00030 acc=1.000 | 21.08 s
+[  64/150] train loss=0.00053 mse=0.00045 ce=0.0088 phys=7.849e-01 acc=0.998 | val loss=0.00026 mse=0.00025 acc=1.000 | 26.18 s
+[  65/150] train loss=0.00030 mse=0.00029 ce=0.0019 phys=7.717e-01 acc=0.999 | val loss=0.00035 mse=0.00032 acc=1.000 | 24.77 s
+[  66/150] train loss=0.00046 mse=0.00040 ce=0.0062 phys=7.821e-01 acc=0.998 | val loss=0.00028 mse=0.00027 acc=1.000 | 25.96 s
+[  67/150] train loss=0.00035 mse=0.00032 ce=0.0033 phys=7.668e-01 acc=0.999 | val loss=0.00025 mse=0.00024 acc=1.000 | 22.84 s
+[  68/150] train loss=0.00040 mse=0.00036 ce=0.0037 phys=7.933e-01 acc=0.999 | val loss=0.00045 mse=0.00036 acc=0.998 | 18.93 s
+[  69/150] train loss=0.00051 mse=0.00044 ce=0.0074 phys=7.666e-01 acc=0.998 | val loss=0.00027 mse=0.00026 acc=1.000 | 22.14 s
+[  70/150] train loss=0.00030 mse=0.00029 ce=0.0017 phys=7.664e-01 acc=0.999 | val loss=0.00028 mse=0.00027 acc=1.000 | 22.95 s
+[train] train (regen 7): 32768 samples, two-phase fraction 0.500, 252.5 s
+[  71/150] train loss=0.00042 mse=0.00038 ce=0.0046 phys=7.775e-01 acc=0.999 | val loss=0.00054 mse=0.00050 acc=1.000 | 18.21 s
+[  72/150] train loss=0.00044 mse=0.00039 ce=0.0054 phys=7.776e-01 acc=0.999 | val loss=0.00172 mse=0.00117 acc=0.980 | 19.59 s
+[  73/150] train loss=0.00036 mse=0.00033 ce=0.0031 phys=7.751e-01 acc=0.999 | val loss=0.00051 mse=0.00044 acc=1.000 | 24.11 s
+[  74/150] train loss=0.00038 mse=0.00035 ce=0.0031 phys=7.678e-01 acc=0.999 | val loss=0.00031 mse=0.00028 acc=0.999 | 24.84 s
+[  75/150] train loss=0.00029 mse=0.00028 ce=0.0017 phys=7.666e-01 acc=1.000 | val loss=0.00024 mse=0.00023 acc=1.000 | 25.63 s
+         new best checkpoint (val score=0.000235)
+[  76/150] train loss=0.00042 mse=0.00038 ce=0.0046 phys=7.651e-01 acc=0.999 | val loss=0.00031 mse=0.00030 acc=1.000 | 25.36 s
+[  77/150] train loss=0.00046 mse=0.00041 ce=0.0052 phys=7.762e-01 acc=0.999 | val loss=0.00051 mse=0.00048 acc=1.000 | 19.14 s
+[  78/150] train loss=0.00034 mse=0.00031 ce=0.0029 phys=7.615e-01 acc=0.999 | val loss=0.00040 mse=0.00036 acc=0.999 | 20.61 s
+[  79/150] train loss=0.00034 mse=0.00032 ce=0.0026 phys=7.565e-01 acc=0.999 | val loss=0.00099 mse=0.00065 acc=0.984 | 19.65 s
+[  80/150] train loss=0.00037 mse=0.00035 ce=0.0025 phys=7.827e-01 acc=0.999 | val loss=0.00027 mse=0.00025 acc=0.999 | 19.90 s
+[train] train (regen 8): 32768 samples, two-phase fraction 0.500, 223.0 s
+[  81/150] train loss=0.00068 mse=0.00053 ce=0.0148 phys=8.365e-01 acc=0.997 | val loss=0.00075 mse=0.00072 acc=0.999 | 18.33 s
+[  82/150] train loss=0.00035 mse=0.00033 ce=0.0022 phys=8.138e-01 acc=0.999 | val loss=0.00022 mse=0.00021 acc=1.000 | 18.03 s
+         new best checkpoint (val score=0.000223)
+[  83/150] train loss=0.00034 mse=0.00032 ce=0.0022 phys=8.035e-01 acc=1.000 | val loss=0.00026 mse=0.00026 acc=1.000 | 18.67 s
+[  84/150] train loss=0.00037 mse=0.00034 ce=0.0034 phys=8.108e-01 acc=0.999 | val loss=0.00029 mse=0.00028 acc=1.000 | 18.12 s
+[  85/150] train loss=0.00037 mse=0.00034 ce=0.0030 phys=7.960e-01 acc=0.999 | val loss=0.00042 mse=0.00040 acc=0.999 | 17.97 s
+[  86/150] train loss=0.00041 mse=0.00037 ce=0.0042 phys=7.961e-01 acc=0.999 | val loss=0.00023 mse=0.00022 acc=1.000 | 18.25 s
+[  87/150] train loss=0.00039 mse=0.00034 ce=0.0044 phys=8.192e-01 acc=0.999 | val loss=0.00107 mse=0.00066 acc=0.994 | 19.14 s
+[  88/150] train loss=0.00048 mse=0.00041 ce=0.0068 phys=8.152e-01 acc=0.998 | val loss=0.00104 mse=0.00085 acc=0.995 | 18.91 s
+[  89/150] train loss=0.00034 mse=0.00032 ce=0.0027 phys=7.909e-01 acc=0.999 | val loss=0.00025 mse=0.00024 acc=1.000 | 18.67 s
+[  90/150] train loss=0.00068 mse=0.00054 ce=0.0140 phys=8.309e-01 acc=0.996 | val loss=0.00027 mse=0.00025 acc=1.000 | 19.32 s
+[train] train (regen 9): 32768 samples, two-phase fraction 0.500, 219.9 s
+[  91/150] train loss=0.00030 mse=0.00028 ce=0.0023 phys=7.768e-01 acc=0.999 | val loss=0.00044 mse=0.00040 acc=0.999 | 23.75 s
+[  92/150] train loss=0.00047 mse=0.00041 ce=0.0063 phys=7.943e-01 acc=0.998 | val loss=0.00023 mse=0.00022 acc=1.000 | 23.65 s
+[  93/150] train loss=0.00040 mse=0.00034 ce=0.0057 phys=7.788e-01 acc=0.998 | val loss=0.00023 mse=0.00022 acc=1.000 | 19.02 s
+[  94/150] train loss=0.00029 mse=0.00027 ce=0.0022 phys=7.758e-01 acc=0.999 | val loss=0.00024 mse=0.00023 acc=1.000 | 18.88 s
+[  95/150] train loss=0.00033 mse=0.00030 ce=0.0032 phys=7.785e-01 acc=0.999 | val loss=0.00041 mse=0.00035 acc=0.998 | 18.12 s
+[  96/150] train loss=0.00032 mse=0.00029 ce=0.0030 phys=7.881e-01 acc=0.999 | val loss=0.00025 mse=0.00025 acc=1.000 | 18.42 s
+[  97/150] train loss=0.00070 mse=0.00051 ce=0.0192 phys=8.011e-01 acc=0.996 | val loss=0.00029 mse=0.00026 acc=0.999 | 18.34 s
+[  98/150] train loss=0.00027 mse=0.00026 ce=0.0018 phys=7.592e-01 acc=0.999 | val loss=0.00037 mse=0.00032 acc=0.999 | 17.67 s
+[  99/150] train loss=0.00038 mse=0.00034 ce=0.0041 phys=7.725e-01 acc=0.999 | val loss=0.00022 mse=0.00022 acc=1.000 | 17.68 s
+[ 100/150] train loss=0.00030 mse=0.00028 ce=0.0023 phys=7.672e-01 acc=0.999 | val loss=0.00032 mse=0.00032 acc=1.000 | 18.35 s
+[train] train (regen 10): 32768 samples, two-phase fraction 0.500, 202.0 s
+[ 101/150] train loss=0.00032 mse=0.00029 ce=0.0030 phys=7.699e-01 acc=0.999 | val loss=0.00021 mse=0.00021 acc=1.000 | 20.99 s
+         new best checkpoint (val score=0.000213)
+[ 102/150] train loss=0.00040 mse=0.00035 ce=0.0056 phys=7.680e-01 acc=0.998 | val loss=0.00040 mse=0.00038 acc=0.999 | 20.25 s
+[ 103/150] train loss=0.00035 mse=0.00031 ce=0.0039 phys=7.649e-01 acc=0.999 | val loss=0.00046 mse=0.00041 acc=0.998 | 20.62 s
+[ 104/150] train loss=0.00045 mse=0.00039 ce=0.0057 phys=7.770e-01 acc=0.999 | val loss=0.00024 mse=0.00024 acc=1.000 | 21.46 s
+[ 105/150] train loss=0.00026 mse=0.00024 ce=0.0018 phys=7.615e-01 acc=1.000 | val loss=0.00023 mse=0.00022 acc=1.000 | 21.14 s
+[ 106/150] train loss=0.00036 mse=0.00031 ce=0.0049 phys=7.645e-01 acc=0.999 | val loss=0.00023 mse=0.00022 acc=1.000 | 20.64 s
+[ 107/150] train loss=0.00043 mse=0.00037 ce=0.0065 phys=7.733e-01 acc=0.998 | val loss=0.00039 mse=0.00037 acc=0.999 | 20.88 s
+[ 108/150] train loss=0.00051 mse=0.00042 ce=0.0093 phys=7.769e-01 acc=0.997 | val loss=0.00031 mse=0.00028 acc=1.000 | 21.81 s
+[ 109/150] train loss=0.00038 mse=0.00033 ce=0.0051 phys=7.536e-01 acc=0.999 | val loss=0.00023 mse=0.00023 acc=1.000 | 19.67 s
+[ 110/150] train loss=0.00025 mse=0.00024 ce=0.0014 phys=7.709e-01 acc=1.000 | val loss=0.00036 mse=0.00034 acc=1.000 | 17.38 s
+[train] train (regen 11): 32768 samples, two-phase fraction 0.500, 189.0 s
+[ 111/150] train loss=0.00032 mse=0.00030 ce=0.0021 phys=8.158e-01 acc=0.999 | val loss=0.00045 mse=0.00043 acc=0.999 | 17.79 s
+[ 112/150] train loss=0.00031 mse=0.00030 ce=0.0019 phys=8.022e-01 acc=1.000 | val loss=0.00018 mse=0.00017 acc=1.000 | 17.83 s
+         new best checkpoint (val score=0.000179)
+[ 113/150] train loss=0.00036 mse=0.00032 ce=0.0040 phys=8.011e-01 acc=0.999 | val loss=0.00031 mse=0.00028 acc=0.999 | 17.55 s
+[ 114/150] train loss=0.00034 mse=0.00031 ce=0.0035 phys=8.162e-01 acc=0.999 | val loss=0.00041 mse=0.00038 acc=0.999 | 17.05 s
+[ 115/150] train loss=0.00045 mse=0.00039 ce=0.0063 phys=7.873e-01 acc=0.998 | val loss=0.00047 mse=0.00044 acc=0.999 | 17.80 s
+[ 116/150] train loss=0.00040 mse=0.00035 ce=0.0054 phys=8.086e-01 acc=0.999 | val loss=0.00022 mse=0.00022 acc=1.000 | 17.17 s
+[ 117/150] train loss=0.00024 mse=0.00023 ce=0.0012 phys=8.139e-01 acc=1.000 | val loss=0.00023 mse=0.00022 acc=1.000 | 17.80 s
+[ 118/150] train loss=0.00048 mse=0.00042 ce=0.0067 phys=8.188e-01 acc=0.998 | val loss=0.00051 mse=0.00044 acc=0.997 | 16.83 s
+[ 119/150] train loss=0.00026 mse=0.00024 ce=0.0016 phys=8.034e-01 acc=1.000 | val loss=0.00028 mse=0.00028 acc=1.000 | 17.14 s
+[ 120/150] train loss=0.00029 mse=0.00027 ce=0.0020 phys=8.016e-01 acc=0.999 | val loss=0.00019 mse=0.00018 acc=1.000 | 18.33 s
+[train] train (regen 12): 32768 samples, two-phase fraction 0.500, 185.4 s
+[ 121/150] train loss=0.00033 mse=0.00030 ce=0.0038 phys=8.013e-01 acc=0.999 | val loss=0.00034 mse=0.00031 acc=0.999 | 17.59 s
+[ 122/150] train loss=0.00033 mse=0.00030 ce=0.0025 phys=7.902e-01 acc=0.999 | val loss=0.00022 mse=0.00021 acc=1.000 | 16.96 s
+[ 123/150] train loss=0.00034 mse=0.00031 ce=0.0027 phys=7.957e-01 acc=0.999 | val loss=0.00022 mse=0.00022 acc=1.000 | 16.82 s
+[ 124/150] train loss=0.00030 mse=0.00029 ce=0.0015 phys=8.115e-01 acc=1.000 | val loss=0.00130 mse=0.00115 acc=0.996 | 17.06 s
+[ 125/150] train loss=0.00055 mse=0.00045 ce=0.0099 phys=8.195e-01 acc=0.998 | val loss=0.00033 mse=0.00031 acc=0.999 | 17.48 s
+[ 126/150] train loss=0.00039 mse=0.00035 ce=0.0047 phys=8.044e-01 acc=0.999 | val loss=0.00025 mse=0.00024 acc=1.000 | 17.71 s
+[ 127/150] train loss=0.00039 mse=0.00035 ce=0.0046 phys=7.976e-01 acc=0.999 | val loss=0.00027 mse=0.00025 acc=0.999 | 17.56 s
+[ 128/150] train loss=0.00028 mse=0.00026 ce=0.0023 phys=7.929e-01 acc=0.999 | val loss=0.00019 mse=0.00019 acc=1.000 | 17.23 s
+[ 129/150] train loss=0.00025 mse=0.00024 ce=0.0015 phys=7.930e-01 acc=1.000 | val loss=0.00086 mse=0.00076 acc=0.998 | 17.42 s
+[ 130/150] train loss=0.00047 mse=0.00041 ce=0.0066 phys=8.101e-01 acc=0.998 | val loss=0.00032 mse=0.00032 acc=1.000 | 17.21 s
+[train] train (regen 13): 32768 samples, two-phase fraction 0.500, 182.8 s
+[ 131/150] train loss=0.00021 mse=0.00021 ce=0.0009 phys=7.690e-01 acc=1.000 | val loss=0.00017 mse=0.00016 acc=1.000 | 18.18 s
+         new best checkpoint (val score=0.000169)
+[ 132/150] train loss=0.00038 mse=0.00034 ce=0.0042 phys=7.652e-01 acc=0.999 | val loss=0.00021 mse=0.00021 acc=1.000 | 18.88 s
+[ 133/150] train loss=0.00027 mse=0.00026 ce=0.0014 phys=7.665e-01 acc=1.000 | val loss=0.00026 mse=0.00025 acc=0.999 | 18.27 s
+[ 134/150] train loss=0.00026 mse=0.00025 ce=0.0015 phys=7.659e-01 acc=1.000 | val loss=0.00022 mse=0.00019 acc=0.999 | 18.17 s
+[ 135/150] train loss=0.00032 mse=0.00028 ce=0.0038 phys=7.758e-01 acc=0.999 | val loss=0.00015 mse=0.00014 acc=1.000 | 17.86 s
+         new best checkpoint (val score=0.000146)
+[ 136/150] train loss=0.00025 mse=0.00024 ce=0.0014 phys=7.797e-01 acc=1.000 | val loss=0.00032 mse=0.00032 acc=1.000 | 17.86 s
+[ 137/150] train loss=0.00039 mse=0.00035 ce=0.0038 phys=7.817e-01 acc=0.999 | val loss=0.00025 mse=0.00023 acc=0.999 | 19.53 s
+[ 138/150] train loss=0.00030 mse=0.00028 ce=0.0028 phys=7.851e-01 acc=0.999 | val loss=0.00017 mse=0.00016 acc=1.000 | 18.41 s
+[ 139/150] train loss=0.00032 mse=0.00030 ce=0.0026 phys=7.748e-01 acc=0.999 | val loss=0.00020 mse=0.00020 acc=1.000 | 20.17 s
+[ 140/150] train loss=0.00030 mse=0.00028 ce=0.0018 phys=7.662e-01 acc=1.000 | val loss=0.00021 mse=0.00020 acc=1.000 | 19.26 s
+[train] train (regen 14): 32768 samples, two-phase fraction 0.500, 191.1 s
+[ 141/150] train loss=0.00033 mse=0.00028 ce=0.0047 phys=7.784e-01 acc=0.999 | val loss=0.00028 mse=0.00028 acc=1.000 | 19.00 s
+[ 142/150] train loss=0.00023 mse=0.00021 ce=0.0016 phys=7.376e-01 acc=1.000 | val loss=0.00016 mse=0.00016 acc=1.000 | 17.99 s
+[ 143/150] train loss=0.00022 mse=0.00021 ce=0.0014 phys=7.806e-01 acc=1.000 | val loss=0.00075 mse=0.00054 acc=0.997 | 18.55 s
+[ 144/150] train loss=0.00026 mse=0.00023 ce=0.0025 phys=7.558e-01 acc=1.000 | val loss=0.00022 mse=0.00022 acc=1.000 | 18.44 s
+[ 145/150] train loss=0.00023 mse=0.00022 ce=0.0013 phys=7.648e-01 acc=1.000 | val loss=0.00029 mse=0.00027 acc=1.000 | 18.00 s
+[ 146/150] train loss=0.00030 mse=0.00027 ce=0.0033 phys=7.818e-01 acc=0.999 | val loss=0.00023 mse=0.00021 acc=1.000 | 18.06 s
+[ 147/150] train loss=0.00026 mse=0.00024 ce=0.0022 phys=7.653e-01 acc=0.999 | val loss=0.00021 mse=0.00021 acc=1.000 | 18.07 s
+[ 148/150] train loss=0.00041 mse=0.00033 ce=0.0086 phys=7.712e-01 acc=0.998 | val loss=0.00014 mse=0.00014 acc=1.000 | 17.93 s
+         new best checkpoint (val score=0.000143)
+[ 149/150] train loss=0.00019 mse=0.00018 ce=0.0009 phys=7.817e-01 acc=1.000 | val loss=0.00020 mse=0.00017 acc=0.999 | 18.22 s
+[ 150/150] train loss=0.00032 mse=0.00029 ce=0.0026 phys=7.632e-01 acc=0.999 | val loss=0.00014 mse=0.00013 acc=1.000 | 17.92 s
+         new best checkpoint (val score=0.000137)
+[train] finished 150 epochs in 5748.5 s; best epoch 150 with val score 0.000137
+[train] best weights: models/baseline\best.pt
+[train] curves:       runs/baseline\training_curves.png
+[train] history:      runs/baseline\history.json

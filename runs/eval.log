@@ -1,0 +1,46 @@
+[evaluate] training curves saved to C:\Users\dima4\Documents\Курсовая\runs\full_training_curves.png
+[evaluate] loaded C:\Users\dima4\Documents\Курсовая\models\best.pt (epoch 148, val score 0.000138)
+[dataset] merging 8 chunks (2048 samples)
+[evaluate] independent test set saved to C:\Users\dima4\Documents\Курсовая\data\test_2048.npz
+[evaluate] test set: 2048 points, two-phase 1024, liquid 512, vapour 512
+[evaluate] starting Newton refinement: 2048 points, 10 workers, tol=1e-10, budget=60s/point
+[newton] 100/2048 points refined
+[newton] 200/2048 points refined
+[newton] 300/2048 points refined
+[newton] 400/2048 points refined
+[newton] 500/2048 points refined
+[newton] 600/2048 points refined
+[newton] 700/2048 points refined
+[newton] 800/2048 points refined
+[newton] 900/2048 points refined
+[newton] 1000/2048 points refined
+[newton] 1100/2048 points refined
+[newton] 1200/2048 points refined
+[newton] 1300/2048 points refined
+[newton] 1400/2048 points refined
+[newton] 1500/2048 points refined
+[newton] 1600/2048 points refined
+[newton] 1700/2048 points refined
+[newton] 1800/2048 points refined
+[newton] 1900/2048 points refined
+[newton] 2000/2048 points refined
+[newton] 2048/2048 points refined
+====================================================================
+Hybrid PINN - evaluation on an independent test set
+====================================================================
+checkpoint : C:\Users\dima4\Documents\Курсовая\models\best.pt (epoch 148)
+test set   : 2048 points, two-phase fraction 0.500
+domain acc : 99.95% (2047/2048)
+confusion matrix (rows=true L,V,2p):
+[[ 512    0    0]
+ [   0  512    0]
+ [   1    0 1023]]
+MAE        : P = 4.9158 bar (4.9158e+05 Pa), T = 0.919 K, beta = 0.00366
+Newton     : 2029/2048 converged (99.07%), tol=1e-10, mean iterations 4.24
+  first try: 2021/2048 (98.68%), safeguard recovered 8 points
+  liquid   : 512/512 (100.00%)
+  vapour   : 512/512 (100.00%)
+  two-phase: 1005/1024 (98.14%)
+report     : C:\Users\dima4\Documents\Курсовая\runs\evaluation_report.json
+curves     : C:\Users\dima4\Documents\Курсовая\runs\full_training_curves.png
+elapsed    : 756.9 s

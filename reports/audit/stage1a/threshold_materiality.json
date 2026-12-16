@@ -1,0 +1,14 @@
+{
+ "n_grid": 6840,
+ "bins": {
+  "tpd>=0 (single)": 883,
+  "-1e-8<=tpd<0 (single, near cutoff)": 2465,
+  "-1e-4<=tpd<-1e-8 (unstable, near cutoff)": 2,
+  "-1e-2<=tpd<-1e-4": 80,
+  "tpd<-1e-2 (clearly two-phase)": 3410,
+  "non-finite": 0
+ },
+ "min_negative_tpd": -5.640569707163745,
+ "closest_negative_to_zero": -2.4286128367341278e-18,
+ "max_abs_tpd_among_near": 0.0009680652065284077
+}

@@ -1,0 +1,112 @@
+{
+  "description": "Per-domain speed from runs/benchmark_results.json (one benchmark run, 10 workers, 15 s per-point budget). Time statistics are over converged points; divergence shares are over all points of the domain.",
+  "flash_limit_percent": {
+    "sn": 0.0,
+    "nn": 0.048828125
+  },
+  "single_phase": {
+    "n": 1024,
+    "sn": {
+      "f_div_1_percent": 93.65234375,
+      "f_div_2_percent": 15.0390625,
+      "mean_iterations_converged": 5.979310344827586,
+      "median_ms_converged": 3530.8358499896713,
+      "mean_ms_converged": 5233.356519884981,
+      "mean_ms_all": 6004.194364453042,
+      "median_ms_all": 3628.5909000143874
+    },
+    "nn": {
+      "f_div_1_percent": 6.8359375,
+      "f_div_2_percent": 6.8359375,
+      "mean_iterations_converged": 3.6373165618448637,
+      "median_ms_converged": 51.53075000271201,
+      "mean_ms_converged": 59.343530608788214,
+      "mean_ms_all": 71.61086318399157,
+      "median_ms_all": 52.04194999532774
+    }
+  },
+  "liquid": {
+    "n": 512,
+    "sn": {
+      "f_div_1_percent": 95.1171875,
+      "f_div_2_percent": 29.6875,
+      "mean_iterations_converged": 6.408333333333333,
+      "median_ms_converged": 4664.3595499917865,
+      "mean_ms_converged": 8326.517727777536,
+      "mean_ms_all": 8953.139853320181,
+      "median_ms_all": 4664.3595499917865
+    },
+    "nn": {
+      "f_div_1_percent": 13.28125,
+      "f_div_2_percent": 13.28125,
+      "mean_iterations_converged": 3.8626126126126126,
+      "median_ms_converged": 57.06880000070669,
+      "mean_ms_converged": 69.92001891994076,
+      "mean_ms_all": 93.0215546876525,
+      "median_ms_all": 60.2638500276953
+    }
+  },
+  "vapour": {
+    "n": 512,
+    "sn": {
+      "f_div_1_percent": 92.1875,
+      "f_div_2_percent": 0.390625,
+      "mean_iterations_converged": 5.676470588235294,
+      "median_ms_converged": 3192.7173000003677,
+      "mean_ms_converged": 3049.948608431413,
+      "mean_ms_all": 3055.248875585903,
+      "median_ms_all": 3197.00339998235
+    },
+    "nn": {
+      "f_div_1_percent": 0.390625,
+      "f_div_2_percent": 0.390625,
+      "mean_iterations_converged": 3.4411764705882355,
+      "median_ms_converged": 49.22809998970479,
+      "mean_ms_converged": 50.13576431437304,
+      "mean_ms_all": 50.20017168033064,
+      "median_ms_all": 49.26579998573288
+    }
+  },
+  "two_phase": {
+    "n": 1024,
+    "sn": {
+      "f_div_1_percent": 7.03125,
+      "f_div_2_percent": 1.26953125,
+      "mean_iterations_converged": 6.530168150346192,
+      "median_ms_converged": 2473.0944999610074,
+      "mean_ms_converged": 2911.9314568745513,
+      "mean_ms_all": 2888.380020898637,
+      "median_ms_all": 2465.309300023364
+    },
+    "nn": {
+      "f_div_1_percent": 2.9296875,
+      "f_div_2_percent": 0.09765625,
+      "mean_iterations_converged": 4.790811339198436,
+      "median_ms_converged": 5276.074599998537,
+      "mean_ms_converged": 6099.364135875016,
+      "mean_ms_all": 6093.882315136852,
+      "median_ms_all": 5275.8087500114925
+    }
+  },
+  "all": {
+    "n": 2048,
+    "sn": {
+      "f_div_1_percent": 50.341796875,
+      "f_div_2_percent": 8.154296875,
+      "mean_iterations_converged": 6.27538543328017,
+      "median_ms_converged": 2876.900100032799,
+      "mean_ms_converged": 3985.6368289208426,
+      "mean_ms_all": 4446.28719267584,
+      "median_ms_all": 2960.415399982594
+    },
+    "nn": {
+      "f_div_1_percent": 4.8828125,
+      "f_div_2_percent": 3.466796875,
+      "mean_iterations_converged": 4.234193222053617,
+      "median_ms_converged": 3619.607700034976,
+      "mean_ms_converged": 3184.7563172488244,
+      "mean_ms_all": 3082.746589160422,
+      "median_ms_all": 1172.8534499707166
+    }
+  }
+}

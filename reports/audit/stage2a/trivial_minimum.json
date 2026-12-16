@@ -1,0 +1,94 @@
+{
+ "n_points": 2048,
+ "per_start": {
+  "zK": {
+   "trivial": 1297,
+   "nontrivial": 749,
+   "not_conv": 2
+  },
+  "z/K": {
+   "trivial": 947,
+   "nontrivial": 1099,
+   "not_conv": 2
+  },
+  "z*sqrtK": {
+   "trivial": 1299,
+   "nontrivial": 747,
+   "not_conv": 2
+  },
+  "z/sqrtK": {
+   "trivial": 955,
+   "nontrivial": 1091,
+   "not_conv": 2
+  }
+ },
+ "two_phase_points_with_at_least_one_trivial_start": 909,
+ "two_phase_points_with_no_trivial_start": 185,
+ "examples": [
+  {
+   "i": 1,
+   "T": 289.6463277120944,
+   "P_bar": 1.77930814746429,
+   "z1": 0.3288881142197955,
+   "trivial_per_start": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "tpd_min": -3.3963141287087866
+  },
+  {
+   "i": 2,
+   "T": 367.36879502976694,
+   "P_bar": 36.92283526323048,
+   "z1": 0.2295218482517224,
+   "trivial_per_start": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "tpd_min": -0.4476643974861203
+  },
+  {
+   "i": 3,
+   "T": 309.30061075077685,
+   "P_bar": 1.217024607965887,
+   "z1": 0.37501067017375433,
+   "trivial_per_start": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "tpd_min": -1.8944237918099212
+  },
+  {
+   "i": 8,
+   "T": 339.94988938751476,
+   "P_bar": 26.724729830336287,
+   "z1": 0.25558945954406903,
+   "trivial_per_start": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "tpd_min": -0.7756506869467966
+  },
+  {
+   "i": 9,
+   "T": 277.0460085929816,
+   "P_bar": 91.95683342764544,
+   "z1": 0.7280888469378949,
+   "trivial_per_start": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tpd_min": -0.2650114365694252
+  }
+ ]
+}

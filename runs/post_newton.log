@@ -1,0 +1,10 @@
+[post-newton] refining 2048 points with 10 workers
+[post-newton] done in 651 s
+[post-newton] summary saved to C:\Users\dima4\Documents\Курсовая\runs\post_newton_error.json
+
+[post-newton] ===== recovered-state accuracy =====
+  converged first 1906/2048 (93.07%)
+  converged final 1972/2048 (96.29%)
+  delta P: median 1.26e-10%, mean 9.69e-09%, p95 8.79e-09%, max 3.44e-06%
+  delta T: median 2.21e-11%, mean 2.08e-10%, p95 9.97e-10%, max 1.03e-08%
+[post-newton] =================================

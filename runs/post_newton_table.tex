@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Относительная погрешность восстановления $P$ и $T$ после уточнения Ньютоном для основного запуска seed~0 (полная тестовая выборка, 2048 точек; допуск $10^{-10}$ по невязке $(\rho,e)$). Значения посчитаны на 1977 сошедшейся точке (96.53~\%)}
+\label{tab:post-newton-error}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Величина & Медиана & 95-й перцентиль & Максимум \\
+\midrule
+$\delta P$, \% & $1.3\cdot10^{-10}$ & $9.0\cdot10^{-9}$ & $3.4\cdot10^{-6}$ \\
+$\delta T$, \% & $2.2\cdot10^{-11}$ & $1.0\cdot10^{-9}$ & $6.8\cdot10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize $\delta P=|P_{\mathrm{out}}-P|/P$, $\delta T=|T_{\mathrm{out}}-T|/T$ на точках, где Ньютон сошёлся (все сошедшиеся точки дают невязку $(\rho,e)$ ниже $10^{-10}$). Несошедшиеся $71$ точек в статистику не входят.}
+\end{table}

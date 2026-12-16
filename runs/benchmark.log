@@ -1,0 +1,77 @@
+[benchmark] loading test set C:\Users\dima4\Documents\Курсовая\data\test_2048.npz
+[benchmark] 2048 points: liquid 512, vapour 512, two-phase 1024
+[benchmark] pinn: best.pt (epoch 148, lambda_pinn=0.001)
+[benchmark] baseline: baseline_no_pinn.pt (epoch 150, lambda_pinn=0.0)
+[benchmark] ablation: metrics and fugacity residuals
+[benchmark] cold start P0=2.236e+06 Pa, T0=385.0 K
+[benchmark] Newton: SN and NN on 2048 points, 10 workers
+[benchmark] inference timing and memory
+[benchmark] convergence map on the (P, T) grid
+[benchmark] convergence map: 961 cells in 1099.6 s
+==============================================================================
+Ablation (n = 2048)
+==============================================================================
+PINN-CNNN: domain acc 99.95 %, MAE P 4.916 bar, T 0.919 K, beta 0.0026, fugacity median 0.040, f_div^1 6.98 %
+Baseline : domain acc 99.90 %, MAE P 6.684 bar, T 0.885 K, beta 0.0030, fugacity median 0.034, f_div^1 7.47 %
+==============================================================================
+Newton (tol = 1e-10)
+==============================================================================
+SN: f_div^1 50.29 %, f_div^2 10.06 %, iterations 6.29 (converged points), time 3344.37 ms
+NN: f_div^1 6.98 %, f_div^2 3.86 %, iterations 4.21 (converged points), time 3088.28 ms
+forward flash: 37309.6 us; RTF SN 89.64, RTF NN 0.005, RTF batch 0.000
+==============================================================================
+LaTeX tables
+==============================================================================
+\begin{table}[ht]
+\centering
+\caption{Абляционный эксперимент: влияние физического штрафа на равенство фугитивностей (тестовая выборка, $n=2048$)}
+\label{tab:ablation}
+\begin{tabular}{lcccccc}
+\toprule
+Метод & Точность & MAE $P$, & MAE $T$, & MAE $\beta$ & $\max_i|\ln f_i^L-\ln f_i^V|$ & $f_{\mathrm{div}}^1$, \% \\
+ & доменов, \% & бар & K & & (медиана) & \\
+\midrule
+PINN-CNNN & 99.95 & 4.916 & 0.919 & 0.0026 & 0.040 & 6.98 \\
+Baseline CNNN & 99.90 & 6.684 & 0.885 & 0.0030 & 0.034 & 7.47 \\
+\midrule
+\multicolumn{7}{l}{Вблизи границы фазового перехода ($0<\beta<0.15$ или $0.85<\beta<1$, $n=293$)} \\
+\quad PINN-CNNN & 99.66 & 1.071 & 0.975 & 0.0042 & 0.050 & --- \\
+\quad Baseline CNNN & 99.32 & 1.136 & 1.059 & 0.0041 & 0.048 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Классический метод Ньютона (холодный старт, как в табл.~2 статьи) и Neural\textendash{}Newton (PINN-CNNN) на одной тестовой выборке ($n=2048$, допуск $10^{-10}$)}
+\label{tab:newton}
+\begin{tabular}{lccccc}
+\toprule
+Метод & $f_{\mathrm{div}}^1$, \% & $f_{\mathrm{div}}^2$, \% & Итераций & Время, мс & RTF \\
+\midrule
+Standalone Newton & 50.3 & 10.1 & 6.29 & 3344.4 & 89.6 \\
+Neural\textendash{}Newton & 7.0 & 3.9 & 4.21 & 3088.3 & 82.7745 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize Одна прямая задача (flash): 45470.0~$\mu$s. Время только сети на точку: 221.69~$\mu$s (RTF$_{\mathrm{single}}=0.005$); в батче $N=1024$: RTF$_{\mathrm{batch}}=0.00008$. Время обращения усреднено по сошедшимся точкам.}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Память, занимаемая весами сети, в сравнении с табличным заданием того же отображения}
+\label{tab:memory}
+\begin{tabular}{lcccc}
+\toprule
+Хранилище & Параметров & float32, КиБ & float32, МиБ & Сжатие \\
+\midrule
+PINN-CNNN & 33,734 & 131.8 & 0.129 & $1$ \\
+Таблица $(\log P,\,T,\,z)$, $N=64$ & 262,144 & 4096 & 4.0 & $31\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+[benchmark] LaTeX:   C:\Users\dima4\Documents\Курсовая\runs\benchmark_tables.tex
+
+[benchmark] results: C:\Users\dima4\Documents\Курсовая\runs\benchmark_results.json
+[benchmark] plots:   C:\Users\dima4\Documents\Курсовая\runs\plots

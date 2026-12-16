@@ -1,0 +1,15 @@
+[baseline] generating 32768 reference states (same generator as the main training split)
+[dataset] merging 8 chunks (32768 samples)
+[baseline] reference sample saved to C:\Users\dima4\Documents\Курсовая\runs\baseline_knn\reference_32768.npz (193.5 s)
+[baseline] kNN query 0.002 ms/point over 2048 test points
+[baseline] running Newton from the three initial guesses
+[baseline] Newton done in 453 s
+[baseline] summary saved to C:\Users\dima4\Documents\Курсовая\runs\baseline_comparison.json
+[baseline] table saved to C:\Users\dima4\Documents\Курсовая\runs\baseline_table.tex
+
+[baseline] ===== initial-guess comparison =====
+  method  rawMAE_P  f_div1%  f_div2%  iters  relP_med%  relT_med%
+  cold        nan    77.73    48.44   6.46   1.72e-10   4.63e-11
+  knn      10.292     8.59     5.86   4.32   1.14e-10   1.62e-11
+  pinn      4.916     6.25     4.30   4.24   1.30e-10   2.07e-11
+[baseline] =================================

@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Абляционный эксперимент: влияние физического штрафа на равенство фугитивностей (тестовая выборка, $n=2048$)}
+\label{tab:ablation}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Метод & Точность & MAE $P$, & MAE $T$, & MAE $\beta$ & $\max_i|\ln f_i^L-\ln f_i^V|$ & $f_{\mathrm{div}}^1$, \% \\
+ & доменов, \% & бар & К & & (медиана) & \\
+\midrule
+PINN-CNNN & 99.90 & 4.418 & 0.883 & 0.0024 & 0.032 & 1.66 \\
+Baseline CNNN & 99.90 & 4.418 & 0.883 & 0.0024 & 0.032 & 1.66 \\
+\midrule
+\multicolumn{7}{l}{Вблизи границы фазового перехода ($0<\beta<0.15$ или $0.85<\beta<1$, $n=293$)} \\
+\quad PINN-CNNN & 99.32 & 1.583 & 1.135 & 0.0043 & 0.048 & --- \\
+\quad Baseline CNNN & 99.32 & 1.583 & 1.135 & 0.0043 & 0.048 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

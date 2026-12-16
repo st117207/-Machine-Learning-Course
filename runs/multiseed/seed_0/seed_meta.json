@@ -1,0 +1,16 @@
+{
+  "seed": 0,
+  "best_val_score": 0.001213092595589842,
+  "best_epoch": 35,
+  "total_seconds": 608.4331338000193,
+  "protocol": {
+    "n_train": 32768,
+    "n_val": 4096,
+    "epochs": 35,
+    "regen_every": 0,
+    "batch_size": 128,
+    "lr": 0.001,
+    "lambda_pinn": 0.001,
+    "physics_warmup": 5
+  }
+}

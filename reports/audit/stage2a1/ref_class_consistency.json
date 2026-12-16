@@ -1,0 +1,34 @@
+{
+ "n_points": 2048,
+ "n_converged_histogram_at_reference": {
+  "4": 2044,
+  "2": 4
+ },
+ "n_points_with_unconverged_start_at_reference": [
+  357,
+  1554,
+  1802,
+  2012
+ ],
+ "three_way_counts_on_reference": {
+  "stable_single": 954,
+  "unstable": 1094,
+  "inconclusive": 0
+ },
+ "two_way_counts_on_reference": {
+  "stable_single": 954,
+  "unstable": 1094,
+  "inconclusive": 0
+ },
+ "n_diffs_two_vs_three": 0,
+ "diffs_two_vs_three": [],
+ "n_points_min_over_finite_beats_min_over_converged": 0,
+ "observed_better": [],
+ "v2_class_counts": {
+  "stable_single": 954,
+  "unstable": 1094,
+  "inconclusive": 0
+ },
+ "n_v2_class_equals_three_way_reference": 2048,
+ "note": "the 3-way rule of §4 on the reference gives 954/1094/0 and coincides with the 2-way rule used by proposal_cost_v2.py; at the reference min over finite starts never beats min over converged starts"
+}

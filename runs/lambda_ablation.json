@@ -1,0 +1,595 @@
+{
+  "generated_at": "2026-12-11T04:31:43",
+  "description": "Ablation of the physics-penalty weight lambda_pinn; all other hyper-parameters, the seed and the 5-epoch warm-up follow runs/config.json",
+  "test_set": {
+    "path": "C:\\Users\\dima4\\Documents\\\u041a\u0443\u0440\u0441\u043e\u0432\u0430\u044f\\data\\test_2048.npz",
+    "n": 2048,
+    "liquid": 512,
+    "vapour": 512,
+    "two_phase": 1024
+  },
+  "newton_budget_seconds": 300.0,
+  "tolerance": 1e-10,
+  "runs": [
+    {
+      "lambda_pinn": 0.0,
+      "checkpoint": {
+        "path": "C:\\Users\\dima4\\Documents\\\u041a\u0443\u0440\u0441\u043e\u0432\u0430\u044f\\runs\\lambda_ablation\\lambda_0\\best.pt",
+        "epoch": 150,
+        "val_score": 0.00013114471377754456,
+        "train_args": {
+          "seed": 0,
+          "epochs": 150,
+          "physics_warmup": 5,
+          "lambda_cls": 0.01,
+          "no_physics": false,
+          "n_train": 32768,
+          "batch_size": 128,
+          "lr": 0.001,
+          "regen_every": 10
+        }
+      },
+      "regression": {
+        "domain_accuracy_percent": 99.90234375,
+        "overall": {
+          "n": 2048,
+          "domain_accuracy_percent": 99.90234375,
+          "mae_P_Pa": 546316.0385062792,
+          "mae_P_bar": 5.463160385062793,
+          "mae_T_K": 0.9429237852755381,
+          "mae_beta": 0.0030490275502326495,
+          "mape_P_percent": 4.948225581970911
+        },
+        "liquid": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 2034678.245839592,
+          "mae_P_bar": 20.34678245839592,
+          "mae_T_K": 0.9488712376621615,
+          "mae_beta": 0.0020469291739573245,
+          "mape_P_percent": 13.295410030716548
+        },
+        "vapour": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 26273.1541046813,
+          "mae_P_bar": 0.262731541046813,
+          "mae_T_K": 0.940862584562352,
+          "mae_beta": 0.00241922930581491,
+          "mape_P_percent": 1.9653812706309903
+        },
+        "two_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 99.8046875,
+          "mae_P_Pa": 62156.377040421634,
+          "mae_P_bar": 0.6215637704042163,
+          "mae_T_K": 0.9409806594388195,
+          "mae_beta": 0.003864975860579182,
+          "mape_P_percent": 2.2660555132680513
+        },
+        "single_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 1030475.6999721368,
+          "mae_P_bar": 10.304756999721368,
+          "mae_T_K": 0.9448669111122567,
+          "mae_beta": 0.0022330792398861173,
+          "mape_P_percent": 7.630395650673768
+        },
+        "near_boundary": {
+          "n": 293,
+          "domain_accuracy_percent": 99.31740614334471,
+          "mae_P_Pa": 105046.37363510183,
+          "mae_P_bar": 1.0504637363510183,
+          "mae_T_K": 1.2799548669631102,
+          "mae_beta": 0.004110029679979131,
+          "mape_P_percent": 3.492202651333276
+        }
+      },
+      "fugacity": {
+        "two_phase": {
+          "n": 1024,
+          "mean": 0.3411522626099245,
+          "median": 0.036966714618226426,
+          "p90": 0.2810223699016997,
+          "p99": 4.004775427421705,
+          "max": 5.002878152630911
+        },
+        "near_boundary": {
+          "n": 293,
+          "mean": 0.28454151511798786,
+          "median": 0.05320504036182605,
+          "p90": 0.2311858037688368,
+          "p99": 3.6676974051397138,
+          "max": 4.965359400554497
+        },
+        "source": "computed"
+      },
+      "newton": {
+        "f_div_1_percent": 4.98046875,
+        "f_div_2_percent": 3.564453125,
+        "converged_first": 1946,
+        "converged_final": 1975,
+        "n": 2048,
+        "f_div_1_single_phase_percent": 6.8359375,
+        "f_div_1_two_phase_percent": 3.125,
+        "mean_iterations_converged": 4.185822784810126,
+        "mean_elapsed_ms": 2950.0779888105485,
+        "median_elapsed_ms": 3412.3030999908224,
+        "rtf": 85.37352794907721,
+        "by_true_domain": {
+          "liquid": {
+            "n": 512,
+            "f_div_1_percent": 13.28125,
+            "f_div_2_percent": 13.28125,
+            "median_elapsed_ms": 56.888499995693564,
+            "mean_elapsed_ms": 88.19944472543284,
+            "mean_iterations_converged": 3.9414414414414414
+          },
+          "vapour": {
+            "n": 512,
+            "f_div_1_percent": 0.390625,
+            "f_div_2_percent": 0.390625,
+            "median_elapsed_ms": 45.582950027892366,
+            "mean_elapsed_ms": 47.167349612891485,
+            "mean_iterations_converged": 3.407843137254902
+          },
+          "two-phase": {
+            "n": 1024,
+            "f_div_1_percent": 3.125,
+            "f_div_2_percent": 0.29296875,
+            "median_elapsed_ms": 4773.887449991889,
+            "mean_elapsed_ms": 5645.021818359055,
+            "mean_iterations_converged": 4.680705190989226
+          }
+        },
+        "standalone_newton": {
+          "f_div_1_percent": 53.41796875,
+          "f_div_2_percent": 46.435546875,
+          "mean_iterations_converged": 6.661804922515953,
+          "mean_elapsed_ms": 1054.3304172287944,
+          "median_elapsed_ms": 127.57879996206611,
+          "rtf": 30.511704329259754
+        },
+        "forward_seconds": 0.03455494999070652
+      },
+      "final_physics_loss": 0.7412684057336679,
+      "elapsed_seconds": 1326.0055390999769
+    },
+    {
+      "lambda_pinn": 0.0001,
+      "checkpoint": {
+        "path": "C:\\Users\\dima4\\Documents\\\u041a\u0443\u0440\u0441\u043e\u0432\u0430\u044f\\runs\\lambda_ablation\\lambda_1e-4\\best.pt",
+        "epoch": 150,
+        "val_score": 0.00020230696936209824,
+        "train_args": {
+          "seed": 0,
+          "epochs": 150,
+          "physics_warmup": 5,
+          "lambda_cls": 0.01,
+          "no_physics": false,
+          "n_train": 32768,
+          "batch_size": 128,
+          "lr": 0.001,
+          "regen_every": 10
+        }
+      },
+      "regression": {
+        "domain_accuracy_percent": 99.951171875,
+        "overall": {
+          "n": 2048,
+          "domain_accuracy_percent": 99.951171875,
+          "mae_P_Pa": 653055.9190311702,
+          "mae_P_bar": 6.530559190311702,
+          "mae_T_K": 1.480923943730771,
+          "mae_beta": 0.0049802800034794694,
+          "mape_P_percent": 6.0449913746112856
+        },
+        "liquid": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 2401957.20035024,
+          "mae_P_bar": 24.0195720035024,
+          "mae_T_K": 2.0015483409450727,
+          "mae_beta": 0.004695610825001497,
+          "mape_P_percent": 14.647580410602837
+        },
+        "vapour": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 37770.26105332894,
+          "mae_P_bar": 0.3777026105332894,
+          "mae_T_K": 0.9332649726229955,
+          "mae_beta": 0.0018776566372252714,
+          "mape_P_percent": 2.7192191222760465
+        },
+        "two_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 99.90234375,
+          "mae_P_Pa": 86248.10736055594,
+          "mae_P_bar": 0.8624810736055594,
+          "mae_T_K": 1.4944412306775081,
+          "mae_beta": 0.006673926275845555,
+          "mape_P_percent": 3.4065829827831298
+        },
+        "single_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 1219863.7307017844,
+          "mae_P_bar": 12.198637307017844,
+          "mae_T_K": 1.467406656784034,
+          "mae_beta": 0.003286633731113384,
+          "mape_P_percent": 8.683399766439441
+        },
+        "near_boundary": {
+          "n": 293,
+          "domain_accuracy_percent": 99.65870307167235,
+          "mae_P_Pa": 104260.04290406907,
+          "mae_P_bar": 1.0426004290406907,
+          "mae_T_K": 2.07606033220153,
+          "mae_beta": 0.007373822014569229,
+          "mape_P_percent": 4.4050111485688035
+        }
+      },
+      "fugacity": {
+        "two_phase": {
+          "n": 1024,
+          "mean": 0.34972692900394076,
+          "median": 0.05133212215055927,
+          "p90": 0.5788276407290704,
+          "p99": 3.5590955658526093,
+          "max": 4.980919060835371
+        },
+        "near_boundary": {
+          "n": 293,
+          "mean": 0.3512294534093658,
+          "median": 0.05507170542200246,
+          "p90": 0.5328465602690908,
+          "p99": 4.738683604163403,
+          "max": 4.980919060835371
+        },
+        "source": "computed"
+      },
+      "newton": {
+        "f_div_1_percent": 5.712890625,
+        "f_div_2_percent": 3.466796875,
+        "converged_first": 1931,
+        "converged_final": 1977,
+        "n": 2048,
+        "f_div_1_single_phase_percent": 6.8359375,
+        "f_div_1_two_phase_percent": 4.58984375,
+        "mean_iterations_converged": 4.344461305007587,
+        "mean_elapsed_ms": 3278.103784876683,
+        "median_elapsed_ms": 3641.347599972505,
+        "rtf": 96.04771713744455,
+        "by_true_domain": {
+          "liquid": {
+            "n": 512,
+            "f_div_1_percent": 13.28125,
+            "f_div_2_percent": 13.28125,
+            "median_elapsed_ms": 60.434550017816946,
+            "mean_elapsed_ms": 93.0917488300338,
+            "mean_iterations_converged": 4.065315315315315
+          },
+          "vapour": {
+            "n": 512,
+            "f_div_1_percent": 0.390625,
+            "f_div_2_percent": 0.390625,
+            "median_elapsed_ms": 49.07144999015145,
+            "mean_elapsed_ms": 50.77607714622445,
+            "mean_iterations_converged": 3.5294117647058822
+          },
+          "two-phase": {
+            "n": 1024,
+            "f_div_1_percent": 4.58984375,
+            "f_div_2_percent": 0.09765625,
+            "median_elapsed_ms": 5256.192600005306,
+            "mean_elapsed_ms": 6273.548448536587,
+            "mean_iterations_converged": 4.871945259042033
+          }
+        },
+        "standalone_newton": {
+          "f_div_1_percent": 53.41796875,
+          "f_div_2_percent": 46.435546875,
+          "mean_iterations_converged": 6.661804922515953,
+          "mean_elapsed_ms": 1021.3637030081218,
+          "median_elapsed_ms": 123.79240000154823,
+          "rtf": 29.9257309953252
+        },
+        "forward_seconds": 0.03412995001417585
+      },
+      "final_physics_loss": 0.7244496803636811,
+      "elapsed_seconds": 1388.360174099973
+    },
+    {
+      "lambda_pinn": 0.001,
+      "checkpoint": {
+        "path": "C:\\Users\\dima4\\Documents\\\u041a\u0443\u0440\u0441\u043e\u0432\u0430\u044f\\models\\best.pt",
+        "epoch": 148,
+        "val_score": 0.0001378274486101816,
+        "train_args": {
+          "seed": 0,
+          "epochs": 150,
+          "physics_warmup": 5,
+          "lambda_cls": 0.01,
+          "no_physics": false,
+          "n_train": 32768,
+          "batch_size": 128,
+          "lr": 0.001,
+          "regen_every": 10
+        }
+      },
+      "regression": {
+        "domain_accuracy_percent": 99.951171875,
+        "overall": {
+          "n": 2048,
+          "domain_accuracy_percent": 99.951171875,
+          "mae_P_Pa": 491581.89959394827,
+          "mae_P_bar": 4.915818995939483,
+          "mae_T_K": 0.9187751143781238,
+          "mae_beta": 0.0025828073821915804,
+          "mape_P_percent": 4.995215047798044
+        },
+        "liquid": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 1760095.97401359,
+          "mae_P_bar": 17.6009597401359,
+          "mae_T_K": 1.0611682460861345,
+          "mae_beta": 0.0013775459323369442,
+          "mape_P_percent": 9.361792704623905
+        },
+        "vapour": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 27602.10166383662,
+          "mae_P_bar": 0.2760210166383662,
+          "mae_T_K": 0.8069972398359222,
+          "mae_beta": 0.0006770490435883299,
+          "mape_P_percent": 2.23983792578506
+        },
+        "two_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 99.90234375,
+          "mae_P_Pa": 89314.76134918322,
+          "mae_P_bar": 0.8931476134918321,
+          "mae_T_K": 0.9034674857952193,
+          "mae_beta": 0.0041383172764205235,
+          "mape_P_percent": 4.189614780391605
+        },
+        "single_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 893849.0378387133,
+          "mae_P_bar": 8.938490378387133,
+          "mae_T_K": 0.9340827429610283,
+          "mae_beta": 0.001027297487962637,
+          "mape_P_percent": 5.800815315204482
+        },
+        "near_boundary": {
+          "n": 293,
+          "domain_accuracy_percent": 99.65870307167235,
+          "mae_P_Pa": 107068.8135539202,
+          "mae_P_bar": 1.070688135539202,
+          "mae_T_K": 0.9750564274940134,
+          "mae_beta": 0.004199747712459727,
+          "mape_P_percent": 4.565276044788303
+        }
+      },
+      "fugacity": {
+        "two_phase": {
+          "n": 1024,
+          "mean": 0.35924825272279265,
+          "median": 0.040262600234496106,
+          "p90": 2.276193303135444,
+          "p99": 4.103737692322338,
+          "max": 5.003249403997716
+        },
+        "near_boundary": {
+          "n": 293,
+          "mean": 0.3232757377988951,
+          "median": 0.05016417622252867,
+          "p90": 0.19630839029541033,
+          "p99": 4.69338713046037,
+          "max": 4.965396428633792
+        },
+        "source": "computed"
+      },
+      "newton": {
+        "f_div_1_percent": 4.8828125,
+        "f_div_2_percent": 3.466796875,
+        "converged_first": 1948,
+        "converged_final": 1977,
+        "n": 2048,
+        "f_div_1_single_phase_percent": 6.8359375,
+        "f_div_1_two_phase_percent": 2.9296875,
+        "mean_iterations_converged": 4.234193222053617,
+        "mean_elapsed_ms": 2990.510984420078,
+        "median_elapsed_ms": 3375.6549000390805,
+        "rtf": 86.79922283763075,
+        "by_true_domain": {
+          "liquid": {
+            "n": 512,
+            "f_div_1_percent": 13.28125,
+            "f_div_2_percent": 13.28125,
+            "median_elapsed_ms": 56.82604998582974,
+            "mean_elapsed_ms": 87.07236640464089,
+            "mean_iterations_converged": 3.8626126126126126
+          },
+          "vapour": {
+            "n": 512,
+            "f_div_1_percent": 0.390625,
+            "f_div_2_percent": 0.390625,
+            "median_elapsed_ms": 45.39640000439249,
+            "mean_elapsed_ms": 46.91390039010912,
+            "mean_iterations_converged": 3.4411764705882355
+          },
+          "two-phase": {
+            "n": 1024,
+            "f_div_1_percent": 2.9296875,
+            "f_div_2_percent": 0.09765625,
+            "median_elapsed_ms": 4972.604900016449,
+            "mean_elapsed_ms": 5722.4189399409515,
+            "mean_iterations_converged": 4.790811339198436
+          }
+        },
+        "standalone_newton": {
+          "f_div_1_percent": 53.41796875,
+          "f_div_2_percent": 46.435546875,
+          "mean_iterations_converged": 6.661804922515953,
+          "mean_elapsed_ms": 1009.9485532361856,
+          "median_elapsed_ms": 122.08010000176728,
+          "rtf": 29.313635690888493
+        },
+        "forward_seconds": 0.03445320000173524
+      },
+      "final_physics_loss": 0.8150909793631351,
+      "elapsed_seconds": 1308.494377099967
+    },
+    {
+      "lambda_pinn": 0.01,
+      "checkpoint": {
+        "path": "C:\\Users\\dima4\\Documents\\\u041a\u0443\u0440\u0441\u043e\u0432\u0430\u044f\\runs\\lambda_ablation\\lambda_1e-2\\best.pt",
+        "epoch": 150,
+        "val_score": 0.00021773365079440056,
+        "train_args": {
+          "seed": 0,
+          "epochs": 150,
+          "physics_warmup": 5,
+          "lambda_cls": 0.01,
+          "no_physics": false,
+          "n_train": 32768,
+          "batch_size": 128,
+          "lr": 0.001,
+          "regen_every": 10
+        }
+      },
+      "regression": {
+        "domain_accuracy_percent": 100.0,
+        "overall": {
+          "n": 2048,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 522785.945796299,
+          "mae_P_bar": 5.227859457962991,
+          "mae_T_K": 1.4732062191720987,
+          "mae_beta": 0.0034293917456716793,
+          "mape_P_percent": 5.79561893579539
+        },
+        "liquid": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 1947463.799335964,
+          "mae_P_bar": 19.47463799335964,
+          "mae_T_K": 1.0608994181087972,
+          "mae_beta": 0.002377237245673315,
+          "mape_P_percent": 12.016977812973659
+        },
+        "vapour": {
+          "n": 512,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 32263.141206733646,
+          "mae_P_bar": 0.3226314120673365,
+          "mae_T_K": 1.1220470660395758,
+          "mae_beta": 0.0008037543972022566,
+          "mape_P_percent": 2.992865860886248
+        },
+        "two_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 55708.42132124909,
+          "mae_P_bar": 0.5570842132124909,
+          "mae_T_K": 1.854939196270011,
+          "mae_beta": 0.005268287669905574,
+          "mape_P_percent": 4.086316034660826
+        },
+        "single_phase": {
+          "n": 1024,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 989863.4702713488,
+          "mae_P_bar": 9.898634702713489,
+          "mae_T_K": 1.0914732420741866,
+          "mae_beta": 0.0015904958214377856,
+          "mape_P_percent": 7.504921836929953
+        },
+        "near_boundary": {
+          "n": 293,
+          "domain_accuracy_percent": 100.0,
+          "mae_P_Pa": 79027.13061139763,
+          "mae_P_bar": 0.7902713061139763,
+          "mae_T_K": 1.5076005606050848,
+          "mae_beta": 0.004287051399555085,
+          "mape_P_percent": 3.7337794015730905
+        }
+      },
+      "fugacity": {
+        "two_phase": {
+          "n": 1024,
+          "mean": 0.3691740652870259,
+          "median": 0.02123630302281089,
+          "p90": 2.0922098850150155,
+          "p99": 3.804750780531906,
+          "max": 4.970445417633143
+        },
+        "near_boundary": {
+          "n": 293,
+          "mean": 0.34031606126303665,
+          "median": 0.030264339693588216,
+          "p90": 1.4805696451495747,
+          "p99": 3.7821344500423253,
+          "max": 4.966575066929333
+        },
+        "source": "computed"
+      },
+      "newton": {
+        "f_div_1_percent": 4.8828125,
+        "f_div_2_percent": 3.41796875,
+        "converged_first": 1948,
+        "converged_final": 1978,
+        "n": 2048,
+        "f_div_1_single_phase_percent": 6.8359375,
+        "f_div_1_two_phase_percent": 2.9296875,
+        "mean_iterations_converged": 4.394843276036401,
+        "mean_elapsed_ms": 2979.0726507084523,
+        "median_elapsed_ms": 3445.5262000265066,
+        "rtf": 87.84145433494693,
+        "by_true_domain": {
+          "liquid": {
+            "n": 512,
+            "f_div_1_percent": 13.28125,
+            "f_div_2_percent": 13.28125,
+            "median_elapsed_ms": 55.96384996897541,
+            "mean_elapsed_ms": 84.16582382790239,
+            "mean_iterations_converged": 3.9121621621621623
+          },
+          "vapour": {
+            "n": 512,
+            "f_div_1_percent": 0.390625,
+            "f_div_2_percent": 0.390625,
+            "median_elapsed_ms": 45.498450024751946,
+            "mean_elapsed_ms": 46.22902148639696,
+            "mean_iterations_converged": 3.680392156862745
+          },
+          "two-phase": {
+            "n": 1024,
+            "f_div_1_percent": 2.9296875,
+            "f_div_2_percent": 0.0,
+            "median_elapsed_ms": 4959.414049983025,
+            "mean_elapsed_ms": 5703.971923242307,
+            "mean_iterations_converged": 4.9599609375
+          }
+        },
+        "standalone_newton": {
+          "f_div_1_percent": 53.41796875,
+          "f_div_2_percent": 46.435546875,
+          "mean_iterations_converged": 6.661804922515953,
+          "mean_elapsed_ms": 1016.1108303557888,
+          "median_elapsed_ms": 123.73799999477342,
+          "rtf": 29.96122067809152
+        },
+        "forward_seconds": 0.03391420000116341
+      },
+      "final_physics_loss": 0.8603237489813961,
+      "elapsed_seconds": 1309.983122000005
+    }
+  ]
+}

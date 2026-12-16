@@ -1,0 +1,57 @@
+% Requires \usepackage{booktabs}
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Абляционный эксперимент: влияние физического штрафа на равенство фугитивностей (тестовая выборка, $n=2048$)}
+\label{tab:ablation}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Метод & Точность & MAE $P$, & MAE $T$, & MAE $\beta$ & $\max_i|\ln f_i^L-\ln f_i^V|$ & $f_{\mathrm{div}}^1$, \% \\
+ & доменов, \% & бар & К & & (медиана) & \\
+\midrule
+PINN-CNNN & 99.90 & 4.826 & 0.825 & 0.0027 & 0.029 & 1.66 \\
+Baseline CNNN & 99.90 & 4.829 & 0.945 & 0.0023 & 0.031 & 1.61 \\
+\midrule
+\multicolumn{7}{l}{Вблизи границы фазового перехода ($0<\beta<0.15$ или $0.85<\beta<1$, $n=293$)} \\
+\quad PINN-CNNN & 99.32 & 1.002 & 1.176 & 0.0038 & 0.045 & --- \\
+\quad Baseline CNNN & 99.32 & 1.240 & 1.137 & 0.0043 & 0.043 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Классический метод Ньютона (холодный старт, как в табл.~2 из~[1]) и \mbox{Neural-Newton} (PINN-CNNN) на одной тестовой выборке ($n=2048$, допуск $10^{-10}$)}
+\label{tab:newton}
+\begin{tabular}{lcccccc}
+\toprule
+Метод & $f_{\mathrm{div}}^1$, \% & $f_{\mathrm{div}}^2$, \% & Итераций & Время, мс & Время, мс & RTF \\
+ & & & & (медиана) & (среднее) & \\
+\midrule
+Standalone Newton & --- & --- & --- & --- & --- & --- \\
+Neural-Newton & 1.7 & 0.1 & 4.12 & 297 & 2874 & 84 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize Одна прямая задача (флеш): 34.4~мс (медиана). RTF~--- отношение среднего времени обращения к медиане времени одного прямого расчёта. Время только сети на одну точку: 0.15~мс (RTF$_{\mathrm{single}}=4.4\cdot10^{-3}$); в батче $N=1024$: RTF$_{\mathrm{batch}}=6.2\cdot10^{-5}$. Время обращения усреднено по сошедшимся точкам.}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Память, занимаемая весами сети, в сравнении с плотной таблицей термодинамических свойств}
+\label{tab:memory}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Хранилище & Элементов & float32, КиБ & float32, МиБ & Выигрыш \\
+\midrule
+PINN-CNNN & 33,734 & 131.8 & 0.129 & $1$ \\
+Таблица $(\log P,\,T,\,z)$, $N=64$ & 262,144 & 2048 & 2.0 & $16\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

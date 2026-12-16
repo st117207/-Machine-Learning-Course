@@ -1,0 +1,84 @@
+{
+  "train_args": {
+    "n_train": 32768,
+    "n_val": 8192,
+    "epochs": 150,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "regen_every": 10,
+    "lambda_cls": 0.01,
+    "lambda_pinn": 0.0,
+    "physics_warmup": 5,
+    "no_physics": false,
+    "hidden_dims": [
+      64,
+      128,
+      128,
+      64
+    ],
+    "dropout": 0.0,
+    "seed": 0,
+    "device": "auto",
+    "gen_workers": 8,
+    "num_workers": 0,
+    "models_dir": "C:\\Users\\dima4\\Documents\\\u041a\u0443\u0440\u0441\u043e\u0432\u0430\u044f\\runs\\lambda_ablation\\lambda_0",
+    "runs_dir": "C:\\Users\\dima4\\Documents\\\u041a\u0443\u0440\u0441\u043e\u0432\u0430\u044f\\runs\\lambda_ablation\\lambda_0",
+    "plot_every": 10,
+    "two_phase_fraction": 0.5,
+    "T_min": 250.0,
+    "T_max": 520.0,
+    "P_min": 100000.0,
+    "P_max": 50000000.0,
+    "z_min": 0.05,
+    "z_max": 0.95,
+    "exact": false,
+    "smoke": false
+  },
+  "dataset_config": {
+    "T_min": 250.0,
+    "T_max": 520.0,
+    "P_min": 100000.0,
+    "P_max": 50000000.0,
+    "z_min": 0.05,
+    "z_max": 0.95,
+    "two_phase_fraction": 0.5,
+    "seed": 0,
+    "fast": true,
+    "max_attempts": 400
+  },
+  "normalizer": {
+    "input_min": [
+      -0.47631250095213995,
+      -481917.9609329806,
+      0.005010805644394455
+    ],
+    "input_max": [
+      6.908751816063751,
+      486694.12594975816,
+      0.9949487181191475
+    ],
+    "target_min": [
+      11.388633303001784,
+      244.6,
+      -0.05
+    ],
+    "target_max": [
+      17.851825725360865,
+      525.4,
+      1.05
+    ]
+  },
+  "model_kwargs": {
+    "input_dim": 3,
+    "hidden_dims": [
+      64,
+      128,
+      128,
+      64
+    ],
+    "n_params": 3,
+    "n_classes": 3,
+    "dropout": 0.0
+  }
+}

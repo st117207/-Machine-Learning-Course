@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Сравнение основного чекпоинта PINN-Neural-Newton (seed~0) и контрольной сети без штрафа на независимой тестовой выборке ($n=2048$). Штраф оценивается при teacher forcing по истинным составам фаз из меток}
+\label{tab:ablation}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Метод & Точность & MAE $P$, & MAE $T$, & MAE $\beta$ & $\max_i|\ln f_i^L-\ln f_i^V|$ & $f_{\mathrm{div}}^1$, \% \\
+ & доменов, \% & бар & К & & (медиана) & \\
+\midrule
+PINN-Neural-Newton & 99.95 & 4.916 & 0.919 & 0.0026 & 0.040 & 4.88 \\
+Baseline PINN-Neural-Newton & 99.90 & 6.684 & 0.885 & 0.0030 & 0.034 & 5.18 \\
+\midrule
+\multicolumn{7}{l}{Вблизи границы фазового перехода ($0<\beta<0.15$ или $0.85<\beta<1$, $n=293$)} \\
+\quad PINN-Neural-Newton & 99.66 & 1.071 & 0.975 & 0.0042 & 0.050 & --- \\
+\quad Baseline PINN-Neural-Newton & 99.32 & 1.136 & 1.059 & 0.0041 & 0.048 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+# Требования по сторонним пакетам, собранные из import в src/, scripts/, src/train.py.
+# Версии указаны только там, где подтверждены установленными в текущем окружении
+# (importlib.metadata / python -c "import torch;print(torch.__version__)").
+# Python 3.12.10. Модули вида benchmark, dataset, eos_pr, model, loss и т.п. —
+# собственные модули проекта, не пакеты.
+
+torch==2.15.0+cpu    # подтверждено: python -c "import torch;print(torch.__version__)"
+numpy==2.5.4         # подтверждено: importlib.metadata.version('numpy')
+scipy==1.18.1        # подтверждено: importlib.metadata.version('scipy')
+matplotlib==3.11.2   # подтверждено: importlib.metadata.version('matplotlib')
+psutil==7.2.2        # подтверждено: importlib.metadata.version('psutil')
+PyYAML==6.0.3        # подтверждено: importlib.metadata.version('PyYAML')
+threadpoolctl==3.8.0 # подтверждено: importlib.metadata.version('threadpoolctl')

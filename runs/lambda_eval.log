@@ -1,0 +1,19 @@
+[summary] evaluating lambda=0
+[summary]   acc=99.90% MAE_P=5.463 f_div^1=7.62% fug_med=0.037
+[summary] evaluating lambda=0.0001
+[summary]   acc=99.95% MAE_P=6.531 f_div^1=8.20% fug_med=0.051
+[summary] evaluating lambda=0.001
+[summary]   acc=99.95% MAE_P=4.916 f_div^1=6.25% fug_med=0.040
+[summary] evaluating lambda=0.01
+[summary]   acc=100.00% MAE_P=5.228 f_div^1=6.45% fug_med=0.021
+[summary] wrote C:\Users\dima4\Documents\Курсовая\runs\lambda_ablation.json
+[summary] wrote C:\Users\dima4\Documents\Курсовая\runs\lambda_ablation_table.tex
+[lambda] figure saved to C:\Users\dima4\Documents\Курсовая\runs\plots\lambda_ablation.png
+
+[summary] ===== comparison =====
+  lambda   acc%   MAE_P  MAE_T   MAE_b   2p_P    2p_b  bnd_P  fug_med  fug_p90  fug_nb  fdiv1 fdiv1_1p fdiv1_2p  MAPE_P  MAPE_2p
+   0e+00  99.90   5.463  0.943  0.0030  0.622  0.0039  1.050    0.037    0.281   0.053   7.62     6.84     8.40    4.95     2.27
+   1e-04  99.95   6.531  1.481  0.0050  0.862  0.0067  1.043    0.051    0.579   0.055   8.20     6.84     9.57    6.04     3.41
+   1e-03  99.95   4.916  0.919  0.0026  0.893  0.0041  1.071    0.040    2.276   0.050   6.25     6.84     5.66    5.00     4.19
+   1e-02 100.00   5.228  1.473  0.0034  0.557  0.0053  0.790    0.021    2.092   0.030   6.45     6.84     6.05    5.80     4.09
+[summary] =======================

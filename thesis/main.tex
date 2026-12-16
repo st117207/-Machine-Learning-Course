@@ -1,0 +1,113 @@
+% =======================================================================
+% Курсовая работа: «Обращение уравнения состояния бинарной смеси
+% методом PINN-Neural-Newton»
+% Объект исследования: бинарная смесь метан (CH4) + н-гептан (C7H16)
+%
+% Сборка: pdflatex main.tex (два прохода для содержания и ссылок)
+% либо:   latexmk -pdf main.tex
+% =======================================================================
+
+% ОБЯЗАТЕЛЬНО ИМЕННО ТАКОЙ documentclass!
+% (Основной кегль = 14pt, поэтому необходим extsizes)
+% Формат, разумеется, А4
+% article потому что стандарт не подразумевает разделов
+% Глава = section, Параграф = subsection
+\documentclass[a4paper,article,14pt]{extarticle}
+
+% Подключаем главный пакет со всем необходимым
+\usepackage{spbudiploma_tempora}
+
+% Пакеты по желанию (самые распространенные)
+% Хитрые мат. символы
+\usepackage{euscript}
+% Таблицы
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{booktabs}
+% Картинки (можно вставлять даже pdf)
+\usepackage[pdftex]{graphicx}
+% Пути поиска иллюстраций
+\graphicspath{{images/}}
+
+\usepackage{amsthm,amssymb,amsmath}
+\usepackage{textcomp}
+
+% Убираем предупреждения о повторяющихся идентификаторах формул
+\hypersetup{hypertexnames=false,hidelinks}
+
+% Короткие макросы для величин
+\newcommand{\p}{\ensuremath{p}}
+\newcommand{\T}{\ensuremath{T}}
+\newcommand{\vv}{\ensuremath{v}}
+\newcommand{\R}{\ensuremath{R}}
+
+\begin{document}
+
+% Титульный лист
+\input{titlepage.tex}
+
+% Содержание
+\tableofcontents
+\pagebreak
+
+% -----------------------------------------------------------------------
+% Модульные главы
+% -----------------------------------------------------------------------
+\input{sections/intro.tex}
+
+\input{sections/literature.tex}
+
+\input{sections/problem.tex}
+
+\input{sections/methodology.tex}
+
+\input{sections/experiments.tex}
+
+\input{sections/conclusion.tex}
+
+
+% -----------------------------------------------------------------------
+% Библиография в cpsconf-стиле
+% -----------------------------------------------------------------------
+\begin{thebibliography}{99}
+
+\bibitem{iben2021} Iben U., D\"orr A., Boeru E., Astrakhantsev N. Inversion of equations of state by combining multi-task neural networks and Newton's method // Inverse Problems in Science and Engineering. 2021. Vol.~29, no.~13. P.~3490--3508. DOI: 10.1080/17415977.2021.2009822.
+
+\bibitem{peng1976} Peng D.-Y., Robinson D.B. A new two-constant equation of state // Industrial \& Engineering Chemistry Fundamentals. 1976. Vol.~15, no.~1. P.~59--64.
+
+\bibitem{soave1972} Soave G. Equilibrium constants from a modified Redlich--Kwong equation of state // Chemical Engineering Science. 1972. Vol.~27, no.~6. P.~1197--1203.
+
+\bibitem{michelsen1982} Michelsen M.L. The isothermal flash problem. Part~I. Stability // Fluid Phase Equilibria. 1982. Vol.~9, no.~1. P.~1--19.
+
+\bibitem{michelsen1982a} Michelsen M.L. The isothermal flash problem. Part~II. Phase-split calculation // Fluid Phase Equilibria. 1982. Vol.~9, no.~1. P.~21--40.
+
+\bibitem{michelsen1999} Michelsen M.L. State function based flash specifications // Fluid Phase Equilibria. 1999. Vol.~158--160. P.~617--626. DOI: 10.1016/S0378-3812(99)00120-2.
+
+\bibitem{wilson1969} Wilson G.M. A modified Redlich--Kwong equation of state, application to general physical data calculations // Paper 15C, 65th National AIChE Meeting. Cleveland, OH, 1969.
+
+\bibitem{baker1982} Baker L.E., Pierce A.C., Luks K.D. Gibbs energy analysis of phase equilibria // Society of Petroleum Engineers Journal. 1982. Vol.~22, no.~5. P.~731--742. DOI: 10.2118/9806-PA.
+
+\bibitem{danesh1998} Danesh A. PVT and Phase Behaviour of Petroleum Reservoir Fluids. Amsterdam: Elsevier, 1998. (Developments in Petroleum Science, Vol.~47.)
+
+\bibitem{raissi2019} Raissi M., Perdikaris P., Karniadakis G.E. Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations // Journal of Computational Physics. 2019. Vol.~378. P.~686--707.
+
+\bibitem{karniadakis2021} Karniadakis G.E., Kevrekidis I.G., Lu L., Perdikaris P., Wang S., Yang L. Physics-informed machine learning // Nature Reviews Physics. 2021. Vol.~3, no.~6. P.~422--440. DOI: 10.1038/s42254-021-00314-5.
+
+\bibitem{wang2022} Wang S., Teng Y., Perdikaris P. Understanding and mitigating gradient pathologies in physics-informed neural networks // SIAM Journal on Scientific Computing. 2021. Vol.~43, no.~5. P.~A3055--A3081. DOI: 10.1137/20M1318043.
+
+\bibitem{ramprasad2017} Ramprasad R., Batra R., Pilania G., Mannodi-Kanakkithodi A., Kim C. Machine learning in materials informatics: recent applications and prospects // npj Computational Materials. 2017. Vol.~3, no.~1. Article 54. DOI: 10.1038/s41524-017-0056-5.
+
+\bibitem{lemmon2018} Lemmon E.W., Bell I.H., Huber M.L., McLinden M.O. NIST Standard Reference Database 23: Reference Fluid Thermodynamic and Transport Properties~--- REFPROP, Version 10.0. Gaithersburg: National Institute of Standards and Technology, 2018. DOI: 10.18434/T4/1502528.
+
+\bibitem{goodfellow2016} Goodfellow I., Bengio Y., Courville A. Deep Learning. Cambridge, MA: MIT Press, 2016.
+
+\bibitem{nocedal2006} Nocedal J., Wright S.J. Numerical Optimization. 2nd ed. New York: Springer, 2006.
+
+\bibitem{poling2001} Poling B.E., Prausnitz J.M., O'Connell J.P. The Properties of Gases and Liquids. 5th ed. New York: McGraw-Hill, 2001.
+
+\bibitem{rachford1952} Rachford H.H., Rice J.D. Procedure for use of electronic digital computers in calculating flash vaporization hydrocarbon equilibrium // Journal of Petroleum Technology. 1952. Vol.~4, no.~10. Sec.~1, P.~19; Sec.~2, P.~3.
+
+\end{thebibliography}
+
+\end{document}

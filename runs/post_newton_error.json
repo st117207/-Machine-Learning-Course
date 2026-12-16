@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-09T12:00:22",
+  "model": "C:\\Users\\dima4\\Documents\\Курсовая\\models\\best.pt",
+  "data": "C:\\Users\\dima4\\Documents\\Курсовая\\data\\test_2048.npz",
+  "n": 2048,
+  "tolerance": 1e-10,
+  "max_iter": 30,
+  "budget_seconds": 15.0,
+  "elapsed_seconds": 650.8364714999916,
+  "raw_relative_error_percent": {
+    "P": {
+      "median": 3.433878562218461,
+      "p95": 16.13280135622187
+    },
+    "T": {
+      "median": 0.20809150993889286,
+      "p95": 0.7539743270315038
+    }
+  },
+  "overall": {
+    "n": 2048,
+    "f_div_1_percent": 6.4453,
+    "f_div_2_percent": 3.7598,
+    "converged_first": 1916,
+    "converged_final": 1971,
+    "mean_iterations_converged": 4.21,
+    "mean_iterations_first": 4.220881427072403,
+    "median_elapsed_ms_converged": 3708.4770499932347,
+    "mean_elapsed_ms_converged": 3088.7693885395206,
+    "post_newton": {
+      "n": 1971,
+      "rel_P_percent": {
+        "n": 1972,
+        "mean": 9.686575681998306e-09,
+        "median": 1.2633362062568517e-10,
+        "p90": 4.3205460364897115e-09,
+        "p95": 8.78740933499521e-09,
+        "max": 3.4409389738655645e-06
+      },
+      "rel_T_percent": {
+        "n": 1972,
+        "mean": 2.08110077845381e-10,
+        "median": 2.2086646184525675e-11,
+        "p90": 4.6342390729645347e-10,
+        "p95": 9.967635347937199e-10,
+        "max": 1.029430284130861e-08
+      },
+      "share_rel_P_below_0.01_percent": 100.0,
+      "share_rel_T_below_0.01_percent": 100.0,
+      "share_rel_P_below_0.1_percent": 100.0,
+      "share_rel_T_below_0.1_percent": 100.0
+    }
+  },
+  "per_domain": {
+    "liquid": {
+      "n": 444,
+      "rel_P_percent": {
+        "median": 8.106385960916636e-12,
+        "mean": 3.990775879114667e-08,
+        "p95": 1.6887696005912917e-07,
+        "max": 3.4409389738655645e-06
+      },
+      "rel_T_percent": {
+        "median": 2.053806391580438e-14,
+        "mean": 1.0591353692915937e-10,
+        "p95": 3.0988366001785194e-10,
+        "max": 1.029430284130861e-08
+      }
+    },
+    "vapour": {
+      "n": 510,
+      "rel_P_percent": {
+        "median": 5.526069920327756e-11,
+        "mean": 1.2686827730226912e-09,
+        "p95": 6.7244956605363425e-09,
+        "max": 1.0306389751143714e-08
+      },
+      "rel_T_percent": {
+        "median": 6.549516541801274e-13,
+        "mean": 3.648660485915426e-11,
+        "p95": 1.6149336840636753e-10,
+        "max": 1.0358801732436137e-09
+      }
+    },
+    "two_phase": {
+      "n": 1018,
+      "rel_P_percent": {
+        "median": 1.655283422171655e-10,
+        "mean": 7.228429542141064e-10,
+        "p95": 3.82496803124464e-09,
+        "max": 1.2928307495558906e-08
+      },
+      "rel_T_percent": {
+        "median": 8.868529801713863e-11,
+        "mean": 3.386633542597012e-10,
+        "p95": 1.531594059902258e-09,
+        "max": 6.39452257393102e-09
+      }
+    },
+    "near_boundary": {
+      "n": 291,
+      "rel_P_percent": {
+        "median": 1.8300566405977626e-10,
+        "p95": 4.475336014843218e-09,
+        "max": 1.1227743631556185e-08
+      },
+      "rel_T_percent": {
+        "median": 7.185882952884257e-11,
+        "p95": 1.1042217399102493e-09,
+        "max": 4.6898895537321435e-09
+      }
+    }
+  },
+  "checkpoint": {
+    "epoch": 148,
+    "train_args": {
+      "n_train": 32768,
+      "n_val": 8192,
+      "epochs": 150,
+      "batch_size": 128,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "regen_every": 10,
+      "lambda_cls": 0.01,
+      "lambda_pinn": 0.001,
+      "physics_warmup": 5,
+      "no_physics": false,
+      "hidden_dims": [
+        64,
+        128,
+        128,
+        64
+      ],
+      "dropout": 0.0,
+      "seed": 0,
+      "device": "auto",
+      "gen_workers": 8,
+      "num_workers": 0,
+      "models_dir": "C:\\Users\\dima4\\Documents\\Курсовая\\models",
+      "runs_dir": "C:\\Users\\dima4\\Documents\\Курсовая\\runs",
+      "plot_every": 10,
+      "two_phase_fraction": 0.5,
+      "T_min": 250.0,
+      "T_max": 520.0,
+      "P_min": 100000.0,
+      "P_max": 50000000.0,
+      "z_min": 0.05,
+      "z_max": 0.95,
+      "exact": false,
+      "smoke": false
+    }
+  },
+  "overall_source": "runs/post_newton_error.json (отдельный повторный прогон уточнения; в таблицах используется зафиксированный основной прогон runs/step3_checks.json)",
+  "note": "Значения delta P/T в этом файле относятся к повторному прогону (1972 точки) и сохранены как есть; в рукописи используются медианы и перцентили основного прогона (runs/step3_checks.json, 1971 точка)."
+}

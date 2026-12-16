@@ -1,0 +1,127 @@
+{
+ "n_hits": 2,
+ "rows": [
+  {
+   "z1": 0.8,
+   "T": 330.0,
+   "P_bar": 262.88524482193753,
+   "runs": {
+    "mi300_tol1e-10": {
+     "tpd": -9.578334147590344e-05,
+     "conv": false,
+     "it": 300,
+     "cls": "unstable"
+    },
+    "mi1000_tol1e-10": {
+     "tpd": -9.578334840323202e-05,
+     "conv": true,
+     "it": 584,
+     "cls": "unstable"
+    },
+    "mi3000_tol1e-10": {
+     "tpd": -9.578334840323202e-05,
+     "conv": true,
+     "it": 584,
+     "cls": "unstable"
+    },
+    "mi5000_tol1e-10": {
+     "tpd": -9.578334840323202e-05,
+     "conv": true,
+     "it": 584,
+     "cls": "unstable"
+    },
+    "mi300_tol1e-12": {
+     "tpd": -9.578334147590344e-05,
+     "conv": false,
+     "it": 300,
+     "cls": "unstable"
+    },
+    "mi1000_tol1e-12": {
+     "tpd": -9.578334840310704e-05,
+     "conv": true,
+     "it": 748,
+     "cls": "unstable"
+    },
+    "mi3000_tol1e-12": {
+     "tpd": -9.578334840310704e-05,
+     "conv": true,
+     "it": 748,
+     "cls": "unstable"
+    },
+    "mi5000_tol1e-12": {
+     "tpd": -9.578334840310704e-05,
+     "conv": true,
+     "it": 748,
+     "cls": "unstable"
+    }
+   },
+   "flash": {
+    "domain": 2,
+    "success": true,
+    "beta": 0.03879245648500706,
+    "residual": 1.7763568394002505e-15
+   }
+  },
+  {
+   "z1": 0.85,
+   "T": 350.0,
+   "P_bar": 262.88524482193753,
+   "runs": {
+    "mi300_tol1e-10": {
+     "tpd": -1.8675752573292062e-06,
+     "conv": false,
+     "it": 300,
+     "cls": "unstable"
+    },
+    "mi1000_tol1e-10": {
+     "tpd": -2.7106685264821393e-06,
+     "conv": false,
+     "it": 1000,
+     "cls": "unstable"
+    },
+    "mi3000_tol1e-10": {
+     "tpd": -2.7135076512409087e-06,
+     "conv": false,
+     "it": 3000,
+     "cls": "unstable"
+    },
+    "mi5000_tol1e-10": {
+     "tpd": -2.713507654161299e-06,
+     "conv": true,
+     "it": 3888,
+     "cls": "unstable"
+    },
+    "mi300_tol1e-12": {
+     "tpd": -1.8675752573292062e-06,
+     "conv": false,
+     "it": 300,
+     "cls": "unstable"
+    },
+    "mi1000_tol1e-12": {
+     "tpd": -2.7106685264821393e-06,
+     "conv": false,
+     "it": 1000,
+     "cls": "unstable"
+    },
+    "mi3000_tol1e-12": {
+     "tpd": -2.7135076512409087e-06,
+     "conv": false,
+     "it": 3000,
+     "cls": "unstable"
+    },
+    "mi5000_tol1e-12": {
+     "tpd": -2.713507654111569e-06,
+     "conv": false,
+     "it": 5000,
+     "cls": "unstable"
+    }
+   },
+   "flash": {
+    "domain": 2,
+    "success": false,
+    "beta": 0.8558377680192786,
+    "residual": 0.00036605548086754425
+   }
+  }
+ ]
+}

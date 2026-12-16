@@ -1,0 +1,20 @@
+{
+ "def_lines": [
+  402
+ ],
+ "call_sites_of_check_deadline": [],
+ "keyword_passes_of_deadline": [
+  1082,
+  1649,
+  1683,
+  1701
+ ],
+ "functions_accepting_deadline_but_not_using": [
+  {
+   "func": "temperature_for_beta",
+   "line": 1113
+  }
+ ],
+ "grep_count": 1,
+ "verdict": "DEAD (defined only, never called)"
+}

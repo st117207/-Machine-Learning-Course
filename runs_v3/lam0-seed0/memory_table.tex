@@ -1,0 +1,15 @@
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Память, занимаемая весами сети, в сравнении с плотной таблицей термодинамических свойств}
+\label{tab:memory}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Хранилище & Элементов & float32, КиБ & float32, МиБ & Выигрыш \\
+\midrule
+PINN-CNNN & 33,734 & 131.8 & 0.129 & $1$ \\
+Таблица $(\log P,\,T,\,z)$, $N=64$ & 262,144 & 2048 & 2.0 & $16\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

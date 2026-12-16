@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\caption{Контролируемая абляция веса физического штрафа $\lambda_{\mathrm{pinn}}$ на тестовой выборке ($n=2048$; seed~0, 150 эпох, регенерация каждые 10 эпох, одинаковый разогрев; меняется только $\lambda_{\mathrm{pinn}}$). Медиана и p90~--- невязка $\max_i|\ln f_i^L-\ln f_i^V|$ на предсказаниях до Ньютона при teacher forcing; $f_{\mathrm{div}}^1$~--- доля расхождений Neural-Newton с первой попытки}
+\label{tab:lambda-ablation}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ccccccccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Вся выборка} & \multicolumn{2}{c}{Двухфазные точки} & \multicolumn{2}{c}{У границы} & \multicolumn{2}{c}{Невязка фугитивностей} & Ньютон \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10} \cmidrule(lr){11-11}
+$\lambda_{\mathrm{pinn}}$ & Точн., \% & MAE $P$, бар & MAE $T$, К & MAE $P$, бар & MAE $\beta$ & MAE $P$, бар & MAE $\beta$ & Медиана & p90 & $f_{\mathrm{div}}^1$, \% \\
+\midrule
+0 & 99.90 & 5.46 & 0.94 & 0.62 & 0.004 & 1.05 & 0.004 & 0.037 & 0.28 & 4.98 \\
+$10^{-4}$ & 99.95 & 6.53 & 1.48 & 0.86 & 0.007 & 1.04 & 0.007 & 0.051 & 0.58 & 5.71 \\
+$10^{-3}$ & 99.95 & 4.92 & 0.92 & 0.89 & 0.004 & 1.07 & 0.004 & 0.040 & 2.28 & 4.88 \\
+$10^{-2}$ & 100.00 & 5.23 & 1.47 & 0.56 & 0.005 & 0.79 & 0.004 & 0.021 & 2.09 & 4.88 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize У границы~--- двухфазные точки с $0<\beta<0.15$ или $0.85<\beta<1$. Невязка фугитивностей (все двухфазные точки) и $f_{\mathrm{div}}^1$ (вся выборка) посчитаны до запуска Ньютона.}
+\end{table}

@@ -1,0 +1,274 @@
+[step3] base Neural-Newton run over 2048 points
+[step3] base run done in 638 s
+[step3] self-consistency on 198 points
+[step3] noise clean: refining 512 points
+[step3] noise 0.1: refining 512 points
+[step3] noise 1: refining 512 points
+{
+ "baseline": {
+  "converged_first": 1909,
+  "converged_first_percent": 93.212890625,
+  "converged_final": 1971,
+  "converged_final_percent": 96.240234375,
+  "failed": 77,
+  "classifier_errors": 1
+ },
+ "guess_errors": {
+  "dP0": {
+   "converged": {
+    "n": 1971,
+    "median": 3.384885565287513,
+    "mean": 4.965001095674118,
+    "p90": 10.584076865500558
+   },
+   "failed": {
+    "n": 77,
+    "median": 5.018291535359695,
+    "mean": 5.768613744372821,
+    "p90": 12.801401702097992
+   },
+   "first_attempt_failed": {
+    "n": 139,
+    "median": 3.7232161075551544,
+    "mean": 4.8546055882143415,
+    "p90": 12.233614440890237
+   }
+  },
+  "dT0": {
+   "converged": {
+    "n": 1971,
+    "median": 0.20591437944980184,
+    "mean": 0.2655138975662936,
+    "p90": 0.5644402566519445
+   },
+   "failed": {
+    "n": 77,
+    "median": 0.2601300428148218,
+    "mean": 0.36206232893847523,
+    "p90": 0.7783081761320898
+   },
+   "first_attempt_failed": {
+    "n": 139,
+    "median": 0.32050591606223267,
+    "mean": 0.38249397169539134,
+    "p90": 0.7142313568058887
+   }
+  },
+  "abs_dP0_bar": {
+   "liquid_failed": {
+    "n": 68,
+    "median": 8.354233772897878,
+    "mean": 9.29459029496647,
+    "p90": 17.451978169041578
+   },
+   "liquid_converged": {
+    "n": 444,
+    "median": 8.690466078434923,
+    "mean": 18.873106411918606,
+    "p90": 49.45083388119755
+   },
+   "all_failed": {
+    "n": 77,
+    "median": 7.9197959605765345,
+    "mean": 8.843496495387368,
+    "p90": 17.49551241509682
+   },
+   "all_converged": {
+    "n": 1971,
+    "median": 0.3466714799892087,
+    "mean": 4.762378525387739,
+    "p90": 10.336582102138987
+   }
+  },
+  "signed": {
+   "liquid_converged": {
+    "sP0": {
+     "n": 444,
+     "median": -1.420987258510685,
+     "mean": -3.897347733634876,
+     "p90": 11.14370839469735
+    },
+    "sT0": {
+     "n": 444,
+     "median": -0.1790227341191042,
+     "mean": -0.20794228497374012,
+     "p90": 0.21321463295860235
+    }
+   },
+   "liquid_failed": {
+    "sP0": {
+     "n": 68,
+     "median": 4.256138159360231,
+     "mean": 3.6094073767538357,
+     "p90": 12.975602703898183
+    },
+    "sT0": {
+     "n": 68,
+     "median": 0.05741863719003565,
+     "mean": 0.17016825354808549,
+     "p90": 0.7345856933731097
+    }
+   },
+   "all_converged": {
+    "sP0": {
+     "n": 1971,
+     "median": -2.6214262667119352,
+     "mean": -2.9170030023823,
+     "p90": 2.917473420052678
+    },
+    "sT0": {
+     "n": 1971,
+     "median": -0.13474262680305954,
+     "mean": -0.13348980406764616,
+     "p90": 0.24100514501543158
+    }
+   },
+   "all_failed": {
+    "sP0": {
+     "n": 77,
+     "median": 3.7364761051110564,
+     "mean": 3.2906882931613946,
+     "p90": 12.801401702097992
+    },
+    "sT0": {
+     "n": 77,
+     "median": 0.0367905236492083,
+     "mean": 0.16246451209434135,
+     "p90": 0.7783081761320898
+    }
+   }
+  },
+  "conditioning_guess": {
+   "liquid_converged": {
+    "n": 444,
+    "median": 9.213607473721288,
+    "mean": 9.221425488371933,
+    "p90": 9.405492608775969
+   },
+   "liquid_failed": {
+    "n": 68,
+    "median": 9.10131962891726,
+    "mean": 9.100695505009872,
+    "p90": 9.235034676399051
+   }
+  }
+ },
+ "energy": {
+  "all": {
+   "min": 303.2104380777953,
+   "p05": 31211.53998108753,
+   "median": 221012.9174716029
+  },
+  "failed": {
+   "n": 77,
+   "min": 303.2104380777953,
+   "median": 366006.9234469892,
+   "n_below_1e4": 2
+  },
+  "n_abs_e_below_1e4": 33,
+  "n_abs_e_below_1e3": 2,
+  "n_abs_e_below_1e5": 388,
+  "scale_floor_share_below_1e5_percent": 18.9453125,
+  "scale_equals_target_share_percent": 99.90234375
+ },
+ "self_consistency": {
+  "n": 198,
+  "converged": 198,
+  "converged_percent": 100.0,
+  "domain_ok": 179,
+  "median_rel_P_percent": 4.510384739070439e-10,
+  "median_rel_T_percent": 7.5806382846071e-12,
+  "max_rel_P_percent": 2.5331903895351503e-06,
+  "max_rel_T_percent": 6.755599452725665e-07,
+  "mean_iterations": 3.1363636363636362,
+  "one_phase": {
+   "n": 99,
+   "converged": 99
+  },
+  "first_failed": {
+   "n": 45,
+   "converged": 45
+  },
+  "by_stratum": {
+   "first_attempt_failed": {
+    "n": 40,
+    "converged": 40,
+    "converged_percent": 100.0,
+    "domain_ok": 21,
+    "median_rel_P_percent": 2.000432136711826e-09,
+    "median_rel_T_percent": 2.0729558492106877e-11
+   },
+   "liquid": {
+    "n": 40,
+    "converged": 40,
+    "converged_percent": 100.0,
+    "domain_ok": 40,
+    "median_rel_P_percent": 9.653678468473914e-10,
+    "median_rel_T_percent": 1.8953695580828482e-12
+   },
+   "vapour": {
+    "n": 40,
+    "converged": 40,
+    "converged_percent": 100.0,
+    "domain_ok": 40,
+    "median_rel_P_percent": 8.747925039570352e-11,
+    "median_rel_T_percent": 6.980988453346831e-12
+   },
+   "two_phase": {
+    "n": 40,
+    "converged": 40,
+    "converged_percent": 100.0,
+    "domain_ok": 40,
+    "median_rel_P_percent": 2.3352388432360984e-10,
+    "median_rel_T_percent": 2.9489643001255577e-11
+   },
+   "two_phase_boundary": {
+    "n": 40,
+    "converged": 40,
+    "converged_percent": 100.0,
+    "domain_ok": 40,
+    "median_rel_P_percent": 3.0098302318142787e-10,
+    "median_rel_T_percent": 4.124108128836515e-11
+   }
+  },
+  "rows": [
+   {
+    "index": 4,
+    "domain": 0,
+    "strata": [
+     "liquid"
+    ],
+    "first_attempt_failed": false,
+    "abs_e": 383158.9135341159,
+    "converged": true,
+    "iterations": 3,
+    "residual": 1.809268235669046e-13,
+    "rel_P_percent": 4.103388948721021e-09,
+    "rel_T_percent": 1.683271921152373e-12,
+    "domain_ok": true
+   },
+   {
+    "index": 21,
+    "domain": 2,
+    "strata": [
+     "two_phase"
+    ],
+    "first_attempt_failed": true,
+    "abs_e": 229167.27847917686,
+    "converged": true,
+    "iterations": 3,
+    "residual": 8.391656396296959e-12,
+    "rel_P_percent": 3.0466540913152414e-09,
+    "rel_T_percent": 9.039564571532533e-11,
+    "domain_ok": true
+   },
+   {
+    "index": 22,
+    "domain": 2,
+    "strata": [
+     "two_phase_boundary"
+    ],
+    "first_attempt_failed": false,
+    "abs_e": 122798.63551058149,
+    "converged": true,
+    "iteratio

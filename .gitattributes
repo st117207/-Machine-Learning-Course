@@ -1,0 +1,9 @@
+# Пометки бинарных файлов. Нормализация концов строк НЕ настраивается
+# сознательно: sections/*.tex в CRLF, titlepage.tex в LF — иначе git покажет
+# изменёнными все файлы.
+
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.pt    binary
+*.npz   binary

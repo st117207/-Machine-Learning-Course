@@ -1,0 +1,62 @@
+# Stage B: single evaluation of every checkpoint.
+#
+# Every entry below is evaluated on the same test set with the SAME
+# deterministic work budget (Stage A).  Per-point results are written to
+# results/cache/<name>.npz (and .csv); no timing is stored here.
+#
+# The timing study lives in configs/timing.yaml / scripts/run_timing.py.
+
+test_data: data/test_2048.npz
+cache_dir: results/cache
+
+# Deterministic work budget (must match Stage A defaults).
+newton:
+  tol: 1.0e-10
+  max_iter: 30
+  max_flash_calls: 800
+  max_inner_iter: 1000000
+  emergency_budget_s: 300.0   # wall-clock emergency fuse only; must never fire
+
+# Subset used for the "canonical run" derived diagnostics (κ, self-consistency).
+# Mirrors src/multiseed.py: SUBSET = {liquid: 64, vapour: 64, two_phase: 128},
+# SUBSET_SEED = 20241209, stratified by true domain.
+subset:
+  liquid: 64
+  vapour: 64
+  two_phase: 128
+  seed: 20241209
+
+# Checkpoints evaluated as neural-Newton (network prediction -> Newton).
+#   main        : λ = 1e-3 (models/best.pt, epoch 148)
+#   baseline    : no-physics baseline used in table 3
+#   ablation_*  : λ ∈ {0, 1e-4, 1e-3, 1e-2}
+# λ = 1e-3 ablation *is* models/best.pt (there is no separate
+# runs/lambda_ablation/lambda_1e-3/ directory); it is therefore listed once as
+# "main" and once as "ablation_1e-3" pointing at the same checkpoint.
+pinn:
+  - name: main
+    checkpoint: models/best.pt
+  - name: baseline
+    checkpoint: models/baseline_no_pinn.pt
+  - name: ablation_0
+    checkpoint: runs/lambda_ablation/lambda_0/best.pt
+  - name: ablation_1e-4
+    checkpoint: runs/lambda_ablation/lambda_1e-4/best.pt
+  - name: ablation_1e-3
+    checkpoint: models/best.pt
+  - name: ablation_1e-2
+    checkpoint: runs/lambda_ablation/lambda_1e-2/best.pt
+
+# kNN baseline: inverse-distance-weighted interpolation over a fixed reference
+# sample, then the same Newton refinement.
+knn:
+  enabled: true
+  name: knn
+  k: 8
+  reference: runs/baseline_knn/reference_32768.npz
+  checkpoint: models/best.pt   # only used to obtain the input normalizer
+
+# Standalone Newton (SN) from a fixed cold start.
+sn:
+  enabled: true
+  name: sn
